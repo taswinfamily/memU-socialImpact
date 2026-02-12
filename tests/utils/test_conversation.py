@@ -2,12 +2,12 @@ import json
 
 import pytest
 
-from memu.utils.conversation import format_conversation_for_preprocess  # type: ignore[import-untyped]
+from impactmind.utils.conversation import format_conversation_for_preprocess  # type: ignore[import-untyped]
 
 
 class TestFormatConversationForPreprocess:
     """
-    Test suite for format_conversation_for_preprocess function in src/memu/utils/conversation.py.
+    Test suite for format_conversation_for_preprocess function in src/impactmind/utils/conversation.py.
 
     Covers:
     - Happy Path: Valid JSON input (list or dict wrapper).

@@ -1,5 +1,5 @@
 include README.md
-recursive-include memu *.py
+recursive-include impactmind *.py
 prune example
 include setup_postgres_env.sh
 exclude .env

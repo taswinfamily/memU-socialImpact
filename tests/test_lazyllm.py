@@ -3,7 +3,7 @@
 Quick test script to verify LazyLLM backend configuration and basic functionality.
 
 Usage:
-    export MEMU_QWEN_API_KEY=your_api_key
+    export IMPACTMIND_QWEN_API_KEY=your_api_key
     python examples/test_lazyllm.py
 """
 
@@ -15,7 +15,7 @@ import sys
 src_path = os.path.abspath("src")
 sys.path.insert(0, src_path)
 
-from memu.llm.lazyllm_client import LazyLLMClient  # noqa: E402
+from impactmind.llm.lazyllm_client import LazyLLMClient  # noqa: E402
 
 
 async def test_lazyllm_client():

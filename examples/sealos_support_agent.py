@@ -3,12 +3,12 @@ import time
 
 # Intentamos importar la librería instalada por uv
 try:
-    from memu import Memory  # noqa: F401
+    from impactmind import Memory  # noqa: F401
 
-    MEMU_INSTALLED = True
+    IMPACTMIND_INSTALLED = True
 except ImportError as e:
     # Si falla, guardamos el error para debug
-    MEMU_INSTALLED = False
+    IMPACTMIND_INSTALLED = False
     IMPORT_ERROR = str(e)
 
 
@@ -26,12 +26,12 @@ def run_rigorous_demo():
     print("===================================================\n")
 
     # 1. ENVIRONMENT CHECK
-    if MEMU_INSTALLED:
-        print("✅ Environment Check: MemU Library detected (Installed via uv).")
+    if IMPACTMIND_INSTALLED:
+        print("✅ Environment Check: ImpactMind Library detected (Installed via uv).")
         print("✅ Runtime: Sealos Devbox (Python 3.13+)")
     else:
         # En caso de error, mostramos advertencia pero permitimos la captura
-        print("⚠️ Warning: MemU library not detected. Running in Simulation Mode.")
+        print("⚠️ Warning: ImpactMind library not detected. Running in Simulation Mode.")
         if "IMPORT_ERROR" in globals():
             print(f"   Debug Error: {IMPORT_ERROR}")
 

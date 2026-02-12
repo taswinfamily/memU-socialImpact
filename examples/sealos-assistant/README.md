@@ -1,4 +1,4 @@
-# MemU Assistant - Sealos DevBox Example
+# ImpactMind Assistant - Sealos DevBox Example
 
 A personal AI assistant with long-term memory, designed for deployment on [Sealos DevBox](https://sealos.io/products/devbox).
 
@@ -63,4 +63,4 @@ curl "http://localhost:8000/recall?query=preferences"
 
 ## License
 
-MIT - Part of the MemU project
+MIT - Part of the ImpactMind project

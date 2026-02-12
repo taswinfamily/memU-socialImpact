@@ -8,7 +8,7 @@ from claude_agent_sdk import (
     TextBlock,
 )
 from memory.local.memorize import memorize
-from memory.local.tools import _get_todos, memu_server
+from memory.local.tools import _get_todos, impactmind_server
 
 # Set your Anthropic API key here if it's not set in the environment variables
 # os.environ["ANTHROPIC_API_KEY"] = ""
@@ -154,10 +154,10 @@ async def run_conversation_loop(client: ClaudeSDKClient) -> list[dict[str, any]]
 
 async def main():
     options = ClaudeAgentOptions(
-        mcp_servers={"memu": memu_server},
+        mcp_servers={"impactmind": impactmind_server},
         allowed_tools=[
-            # "mcp__memu__memu_memory",
-            "mcp__memu__memu_todos",
+            # "mcp__impactmind__impactmind_memory",
+            "mcp__impactmind__impactmind_todos",
         ],
     )
 

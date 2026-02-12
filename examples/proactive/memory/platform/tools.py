@@ -3,13 +3,13 @@ from typing import Any
 import aiohttp
 from claude_agent_sdk import create_sdk_mcp_server, tool
 
-BASE_URL = "https://api.memu.so"
-API_KEY = "your memu api key"
+BASE_URL = "https://api.impactmind.so"
+API_KEY = "your impactmind api key"
 USER_ID = "claude_user"
 AGENT_ID = "claude_agent"
 
 
-@tool("memu_memory", "Retrieve memory based on a query", {"query": str})
+@tool("impactmind_memory", "Retrieve memory based on a query", {"query": str})
 async def get_memory(args: dict[str, Any]) -> dict[str, Any]:
     """Retrieve memory from the memory API based on the provided query."""
     query = args["query"]
@@ -41,7 +41,7 @@ async def _get_todos() -> str:
     return todos
 
 
-@tool("memu_todos", "Retrieve todos for the user", {})
+@tool("impactmind_todos", "Retrieve todos for the user", {})
 async def get_todos() -> dict[str, Any]:
     """Retrieve todos from the memory API."""
     todos = await _get_todos()
@@ -49,4 +49,4 @@ async def get_todos() -> dict[str, Any]:
 
 
 # Create the MCP server with the tool
-memu_server = create_sdk_mcp_server(name="memu", version="1.0.0", tools=[get_memory, get_todos])
+impactmind_server = create_sdk_mcp_server(name="impactmind", version="1.0.0", tools=[get_memory, get_todos])

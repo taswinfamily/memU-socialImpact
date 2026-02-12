@@ -1,14 +1,14 @@
-# Deploying MemU on Sealos DevBox
+# Deploying ImpactMind on Sealos DevBox
 
-This guide demonstrates how to build and deploy a **Personal AI Assistant with Long-Term Memory** using MemU on [Sealos DevBox](https://sealos.io/products/devbox).
+This guide demonstrates how to build and deploy a **Personal AI Assistant with Long-Term Memory** using ImpactMind on [Sealos DevBox](https://sealos.io/products/devbox).
 
 ## Overview
 
-MemU enables AI agents to maintain persistent, structured memory across conversations. Combined with Sealos DevBox's 1-click cloud development environment, you can quickly build and deploy memory-enabled AI applications.
+ImpactMind enables AI agents to maintain persistent, structured memory across conversations. Combined with Sealos DevBox's 1-click cloud development environment, you can quickly build and deploy memory-enabled AI applications.
 
 **What we'll build:**
 - A FastAPI-based AI assistant that remembers user preferences and past conversations
-- Persistent memory storage using MemU's in-memory or PostgreSQL backend
+- Persistent memory storage using ImpactMind's in-memory or PostgreSQL backend
 - Simple REST API for chat interactions
 - One-click deployment to production
 
@@ -40,14 +40,14 @@ Open the terminal in your connected IDE and run:
 
 ```bash
 # Clone or create project directory
-mkdir memu-assistant && cd memu-assistant
+mkdir impactmind-assistant && cd impactmind-assistant
 
 # Create virtual environment
 python -m venv venv
 source venv/bin/activate  # On Windows: venv\Scripts\activate
 
 # Install dependencies
-pip install memu fastapi uvicorn python-dotenv
+pip install impactmind fastapi uvicorn python-dotenv
 ```
 
 ## Step 4: Create the Application
@@ -79,7 +79,7 @@ PORT=8000
 ```python
 """
 Personal AI Assistant with Long-Term Memory
-Powered by MemU + FastAPI on Sealos DevBox
+Powered by ImpactMind + FastAPI on Sealos DevBox
 """
 
 import os
@@ -91,8 +91,8 @@ from pydantic import BaseModel
 
 load_dotenv()
 
-# MemU imports
-from memu.app import MemoryService
+# ImpactMind imports
+from impactmind.app import MemoryService
 
 # Global memory service
 memory_service: MemoryService | None = None
@@ -100,7 +100,7 @@ memory_service: MemoryService | None = None
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
-    """Initialize MemU on startup."""
+    """Initialize ImpactMind on startup."""
     global memory_service
 
     llm_profiles = {
@@ -121,13 +121,13 @@ async def lifespan(app: FastAPI):
     }
 
     memory_service = MemoryService(llm_profiles=llm_profiles)
-    print("✓ MemU Memory Service initialized")
+    print("✓ ImpactMind Memory Service initialized")
     yield
     print("Shutting down...")
 
 
 app = FastAPI(
-    title="MemU Assistant",
+    title="ImpactMind Assistant",
     description="AI Assistant with Long-Term Memory",
     lifespan=lifespan,
 )
@@ -159,7 +159,7 @@ class MemorizeRequest(BaseModel):
 @app.get("/")
 async def root():
     return {
-        "service": "MemU Assistant",
+        "service": "ImpactMind Assistant",
         "status": "running",
         "endpoints": ["/chat", "/memorize", "/recall", "/health"],
     }
@@ -281,7 +281,7 @@ if __name__ == "__main__":
 ### `requirements.txt`
 
 ```
-memu>=0.1.0
+impactmind>=0.1.0
 fastapi>=0.100.0
 uvicorn[standard]>=0.23.0
 python-dotenv>=1.0.0
@@ -341,10 +341,10 @@ For production deployments with persistent storage:
 3. Update your `.env` with the connection string:
 
 ```env
-DATABASE_URL=postgresql://user:password@host:5432/memu
+DATABASE_URL=postgresql://user:password@host:5432/impactmind
 ```
 
-4. Update `main.py` to use PostgreSQL backend (see MemU documentation)
+4. Update `main.py` to use PostgreSQL backend (see ImpactMind documentation)
 
 ## API Reference
 
@@ -370,7 +370,7 @@ DATABASE_URL=postgresql://user:password@host:5432/memu
 │  │       └────────────┼────────────────┘           │   │
 │  │                    │                            │   │
 │  │            ┌───────▼───────┐                    │   │
-│  │            │  MemU Service │                    │   │
+│  │            │  ImpactMind Service │                    │   │
 │  │            │  (Memory Mgmt)│                    │   │
 │  │            └───────┬───────┘                    │   │
 │  │                    │                            │   │
@@ -388,7 +388,7 @@ DATABASE_URL=postgresql://user:password@host:5432/memu
 
 - **Zero Infrastructure Management**: Sealos handles Kubernetes complexity
 - **Instant Environment**: Ready-to-code in 60 seconds
-- **Persistent Memory**: MemU maintains context across sessions
+- **Persistent Memory**: ImpactMind maintains context across sessions
 - **Scalable**: Easily scale resources as needed
 - **Cost-Effective**: Pay only for what you use
 
@@ -401,10 +401,10 @@ DATABASE_URL=postgresql://user:password@host:5432/memu
 
 ## Resources
 
-- [MemU Documentation](https://github.com/NevaMind-AI/memU)
+- [ImpactMind Documentation](https://github.com/ImpactMind-AI/ImpactMind)
 - [Sealos DevBox Guide](https://sealos.io/blog/how-to-setup-devbox)
 - [FastAPI Documentation](https://fastapi.tiangolo.com)
 
 ---
 
-*This guide was created for the MemU PR Hackathon - 2026 New Year Challenge (Issue #228)*
+*This guide was created for the ImpactMind PR Hackathon - 2026 New Year Challenge (Issue #228)*

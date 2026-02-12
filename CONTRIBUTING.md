@@ -1,6 +1,6 @@
-# Contributing to MemU
+# Contributing to ImpactMind
 
-Thank you for your interest in contributing to MemU! This document provides guidelines and information for contributors.
+Thank you for your interest in contributing to ImpactMind! This document provides guidelines and information for contributors.
 
 ## 🌟 Ways to Contribute
 
@@ -12,7 +12,7 @@ We welcome all types of contributions:
 - 🔧 **Code Contributions** - Add features, fix bugs, optimize performance
 - 🧪 **Testing** - Write tests, improve coverage, test edge cases
 - 🎨 **UI/UX** - Enhance user experience and interface design
-- 🌐 **Translations** - Help make MemU accessible globally
+- 🌐 **Translations** - Help make ImpactMind accessible globally
 - 📢 **Community** - Help others in discussions and support channels
 
 ## 🚀 Quick Start for Contributors
@@ -28,8 +28,8 @@ We welcome all types of contributions:
 ```bash
 # 1. Fork the repository on GitHub
 # 2. Clone your fork locally
-git clone https://github.com/YOUR_USERNAME/MemU.git
-cd MemU
+git clone https://github.com/YOUR_USERNAME/ImpactMind.git
+cd ImpactMind
 
 # 3. Install uv if you haven't already
 curl -LsSf https://astral.sh/uv/install.sh | sh
@@ -92,7 +92,7 @@ uv run python -m pytest -m "not slow"
 ### Creating Issues
 
 When reporting bugs, please include:
-- **Environment details** (Python version, OS, MemU version)
+- **Environment details** (Python version, OS, ImpactMind version)
 - **Reproduction steps** with minimal code example
 - **Expected vs actual behavior**
 - **Error messages** or stack traces
@@ -201,13 +201,13 @@ We're currently focusing on:
 
 **Reporting Security Issues:**
 - **DO NOT** create public issues for security vulnerabilities
-- Email security issues privately to [contact@nevamind.ai](mailto:contact@nevamind.ai)
+- Email security issues privately to [contact@impactmind.ai](mailto:contact@impactmind.ai)
 - Include detailed reproduction steps and impact assessment
 - We'll acknowledge receipt within 24 hours
 
 ## 📄 License and Attribution
 
-By contributing to MemU, you agree that:
+By contributing to ImpactMind, you agree that:
 - Your contributions will be licensed under the **Apache License 2.0**
 - You have the right to contribute the code/content
 - Your contribution doesn't violate any third-party rights
@@ -224,16 +224,16 @@ By contributing to MemU, you agree that:
 
 | Channel | Best For |
 |---------|----------|
-| 💬 [Discord](https://discord.gg/memu) | Real-time chat, quick questions |
-| 🗣️ [GitHub Discussions](https://github.com/NevaMind-AI/MemU/discussions) | Feature discussions, Q&A |
-| 🐛 [GitHub Issues](https://github.com/NevaMind-AI/MemU/issues) | Bug reports, feature requests |
-| 📧 [Email](mailto:contact@nevamind.ai) | Private inquiries |
+| 💬 [Discord](https://discord.gg/impactmind) | Real-time chat, quick questions |
+| 🗣️ [GitHub Discussions](https://github.com/ImpactMind-AI/ImpactMind/discussions) | Feature discussions, Q&A |
+| 🐛 [GitHub Issues](https://github.com/ImpactMind-AI/ImpactMind/issues) | Bug reports, feature requests |
+| 📧 [Email](mailto:contact@impactmind.ai) | Private inquiries |
 
 ## 🎉 Recognition
 
 Contributors are recognized in:
 - README.md contributors section
 - Release notes for significant contributions
-- Our [Contributors](https://github.com/NevaMind-AI/MemU/graphs/contributors) page
+- Our [Contributors](https://github.com/ImpactMind-AI/ImpactMind/graphs/contributors) page
 
-Thank you for helping make MemU better! 🚀
+Thank you for helping make ImpactMind better! 🚀

@@ -1,12 +1,12 @@
 """
-Test script to verify Nebius AI works with MemU.
+Test script to verify Nebius AI works with ImpactMind.
 
 Before running:
 1. Get your Nebius API key from https://tokenfactory.nebius.com
 2. Set environment variable: NEBIUS_API_KEY=your_key_here
 
 Usage:
-    cd memU
+    cd ImpactMind
     set NEBIUS_API_KEY=your_key_here
     python examples/test_nebius_provider.py
 
@@ -104,18 +104,18 @@ async def test_nebius_embeddings():
         return False
 
 
-async def test_memu_with_nebius():
-    """Test MemU with Nebius as the LLM provider."""
-    from memu.app import MemoryService
+async def test_impactmind_with_nebius():
+    """Test ImpactMind with Nebius as the LLM provider."""
+    from impactmind.app import MemoryService
 
     api_key = os.environ.get("NEBIUS_API_KEY")
     if not api_key:
         print("ERROR: Set NEBIUS_API_KEY environment variable")
         return False
 
-    print("\nTesting MemU with Nebius provider...")
+    print("\nTesting ImpactMind with Nebius provider...")
 
-    # Configure MemU to use Nebius (using dict config like example_1)
+    # Configure ImpactMind to use Nebius (using dict config like example_1)
     llm_profiles = {
         "default": {
             "provider": "openai",
@@ -134,7 +134,7 @@ async def test_memu_with_nebius():
     }
 
     try:
-        # Create MemU service with Nebius
+        # Create ImpactMind service with Nebius
         service = MemoryService(llm_profiles=llm_profiles)
         print("  ✓ MemoryService initialized with Nebius!")
 
@@ -180,12 +180,12 @@ async def test_memu_with_nebius():
                 print(f"    - {summary}...")
 
         print("\n" + "=" * 60)
-        print("✓ SUCCESS: MemU works with Nebius!")
+        print("✓ SUCCESS: ImpactMind works with Nebius!")
         print("=" * 60)
         return True
 
     except Exception as e:
-        print(f"  ✗ MemU with Nebius failed: {e}")
+        print(f"  ✗ ImpactMind with Nebius failed: {e}")
         import traceback
 
         traceback.print_exc()
@@ -194,7 +194,7 @@ async def test_memu_with_nebius():
 
 async def main():
     print("=" * 60)
-    print("Nebius AI + MemU Integration Test")
+    print("Nebius AI + ImpactMind Integration Test")
     print("=" * 60)
     print(f"Base URL: {NEBIUS_BASE_URL}")
     print(f"Chat Model: {NEBIUS_CHAT_MODEL}")
@@ -216,11 +216,11 @@ async def main():
     embed_ok = await test_nebius_embeddings()
 
     if chat_ok and embed_ok:
-        # Test full MemU integration
-        await test_memu_with_nebius()
+        # Test full ImpactMind integration
+        await test_impactmind_with_nebius()
     else:
         print("\n" + "=" * 60)
-        print("✗ FAILED: Basic API tests failed, skipping MemU test")
+        print("✗ FAILED: Basic API tests failed, skipping ImpactMind test")
         print("=" * 60)
 
 

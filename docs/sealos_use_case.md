@@ -1,7 +1,7 @@
 # 🛡️ Context-Aware Support Agent (Sealos Edition)
 
 ## Overview
-This use case demonstrates how **MemU** enables a support agent to remember user history across sessions, deployed on a **Sealos Devbox** environment.
+This use case demonstrates how **ImpactMind** enables a support agent to remember user history across sessions, deployed on a **Sealos Devbox** environment.
 
 Unlike a standard web app, this demo focuses on the **backend memory orchestration**. It runs as a **CLI (Command Line Interface)** tool to transparently show the internal memory logs, retrieval process, and state persistence without the abstraction layer of a UI.
 
@@ -10,7 +10,7 @@ Unlike a standard web app, this demo focuses on the **backend memory orchestrati
 ### Prerequisites
 - Sealos Devbox Environment
 - Python 3.13+
-- MemU Library (installed via `make install`)
+- ImpactMind Library (installed via `make install`)
 
 ### How to Run the Demo
 Since this is a backend demonstration, you will run the agent directly in the terminal to observe the memory cycle.

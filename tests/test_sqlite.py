@@ -1,9 +1,9 @@
-"""Test SQLite database backend for MemU."""
+"""Test SQLite database backend for ImpactMind."""
 
 import os
 import tempfile
 
-from memu.app import MemoryService
+from impactmind.app import MemoryService
 
 
 def _print_results(title: str, result: dict) -> None:

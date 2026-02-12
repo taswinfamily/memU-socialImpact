@@ -14,7 +14,7 @@ It demonstrates how to use the LazyLLM backend for:
 - defaut source and model are from qwen
 
 Usage:
-    export MEMU_QWEN_API_KEY=your_api_key
+    export IMPACTMIND_QWEN_API_KEY=your_api_key
     python examples/example_5_with_lazyllm_client.py
 """
 
@@ -23,13 +23,13 @@ import os
 import sys
 from pathlib import Path
 
-# Add src to sys.path FIRST before importing memu
+# Add src to sys.path FIRST before importing impactmind
 project_root = Path(__file__).parent.parent
 src_path = str(project_root / "src")
 if src_path not in sys.path:
     sys.path.insert(0, src_path)
 
-from memu.app import MemoryService
+from impactmind.app import MemoryService
 
 # ==========================================
 # PART 1: Conversation Memory Processing

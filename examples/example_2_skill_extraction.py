@@ -15,7 +15,7 @@ import sys
 
 from openai import AsyncOpenAI
 
-from memu.app import MemoryService
+from impactmind.app import MemoryService
 
 # Add src to sys.path
 src_path = os.path.abspath("src")

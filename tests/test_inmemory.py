@@ -1,6 +1,6 @@
 import os
 
-from memu.app import MemoryService
+from impactmind.app import MemoryService
 
 
 async def main():

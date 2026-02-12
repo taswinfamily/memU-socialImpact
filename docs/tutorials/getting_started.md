@@ -1,29 +1,29 @@
 # Quickstart: Adding Long-Term Memory to Python Agents
 
-Welcome to MemU! This guide will help you add robust long-term memory capabilities to your Python agents in just a few minutes. Without MemU, LLMs are limited by their context window. MemU solves this by providing an intelligent, persistent memory layer.
+Welcome to ImpactMind! This guide will help you add robust long-term memory capabilities to your Python agents in just a few minutes. Without ImpactMind, LLMs are limited by their context window. ImpactMind solves this by providing an intelligent, persistent memory layer.
 
 ## Prerequisites
 
 Before we begin, ensure you have the following:
 
--   **Python 3.13+**: MemU takes advantage of modern Python features.
+-   **Python 3.13+**: ImpactMind takes advantage of modern Python features.
 -   **OpenAI API Key**: This quickstart uses OpenAI's models (`gpt-4o-mini`). You will need a valid API key.
 
 ## Step-by-Step Guide
 
 ### 1. Installation
 
-Install MemU using `pip` or `uv`:
+Install ImpactMind using `pip` or `uv`:
 
 ```bash
-pip install memu
+pip install impactmind
 # OR
-uv add memu
+uv add impactmind
 ```
 
 ### 2. Configuration
 
-MemU requires an LLM backend to function. By default, it looks for the `OPENAI_API_KEY` environment variable.
+ImpactMind requires an LLM backend to function. By default, it looks for the `OPENAI_API_KEY` environment variable.
 
 **Linux / macOS / Git Bash:**
 ```bash
@@ -43,9 +43,9 @@ Create a file named `getting_started.py` and paste the following code:
 
 ```python
 """
-Getting Started with MemU: A Robust Example.
+Getting Started with ImpactMind: A Robust Example.
 
-This script demonstrates the core lifecycle of MemU:
+This script demonstrates the core lifecycle of ImpactMind:
 1.  **Initialization**: Setting up the client with secure API key handling.
 2.  **Memory Injection**: Adding a specific memory with metadata.
 3.  **Retrieval**: Searching for that memory using natural language.
@@ -61,7 +61,7 @@ import logging
 import os
 import sys
 
-from memu.app import MemoryService
+from impactmind.app import MemoryService
 
 # Configure logging to show info but suppress noisy libraries
 logging.basicConfig(level=logging.INFO, format="%(asctime)s - %(levelname)s - %(message)s")
@@ -69,12 +69,12 @@ logging.getLogger("httpx").setLevel(logging.WARNING)
 
 
 async def main() -> None:
-    """Run the MemU lifecycle demonstration."""
-    print(">>> MemU Getting Started Example")
+    """Run the ImpactMind lifecycle demonstration."""
+    print(">>> ImpactMind Getting Started Example")
     print("-" * 30)
 
     # 1. API Key Handling
-    # MemU relies on an LLM backend (defaulting to OpenAI).
+    # ImpactMind relies on an LLM backend (defaulting to OpenAI).
     # We ensure the API key is present before proceeding.
     api_key = os.getenv("OPENAI_API_KEY")
     if not api_key:
@@ -152,9 +152,9 @@ if __name__ == "__main__":
 
 ### Understanding the Code
 
-1.  **Initialization**: We configure `MemoryService` with specific `llm_profiles`. This tells MemU which model to use. We also define a `memorize_config` with a "User Facts" category. Categories help the LLM organize and retrieve information more effectively.
+1.  **Initialization**: We configure `MemoryService` with specific `llm_profiles`. This tells ImpactMind which model to use. We also define a `memorize_config` with a "User Facts" category. Categories help the LLM organize and retrieve information more effectively.
 2.  **Memory Injection**: `create_memory_item` is used to explicitly add a piece of knowledge. We tag it with `memory_type="profile"` to semantically indicate this is a user attribute.
-3.  **Retrieval**: We use `retrieve` with a natural language query. MemU's internal workflow ("RAG" or "LLM" based) will determine the best way to find relevant memories.
+3.  **Retrieval**: We use `retrieve` with a natural language query. ImpactMind's internal workflow ("RAG" or "LLM" based) will determine the best way to find relevant memories.
 
 ## Troubleshooting
 
@@ -174,8 +174,8 @@ Also, verify that you didn't accidentally include spaces around the `=` sign in 
 Now that you have the basics running, consider exploring:
 -   **Core Concepts**: Learn about `MemoryService`, `MemoryItem`, and `MemoryCategory`.
 -   **Advanced Configuration**: Switch to local LLMs or use different vector stores.
--   **Integrations**: Connect MemU to your existing agent framework.
+-   **Integrations**: Connect ImpactMind to your existing agent framework.
 
 ## Community Resources
 
-This tutorial was created as part of the MemU 2026 Challenge. For a summary of the architectural analysis, see the author's [LinkedIn Post](https://www.linkedin.com/posts/david-a-mamani-c_github-nevamind-aimemu-memory-infrastructure-activity-7418493617482207232-_MtG?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFdc0CIB__DJovR2t1BOxxJ6tgEeOqVEgx4).
+This tutorial was created as part of the ImpactMind 2026 Challenge. For a summary of the architectural analysis, see the author's [LinkedIn Post](https://www.linkedin.com/posts/david-a-mamani-c_github-impactmind-aiimpactmind-memory-infrastructure-activity-7418493617482207232-_MtG?utm_source=share&utm_medium=member_desktop&rcm=ACoAAFdc0CIB__DJovR2t1BOxxJ6tgEeOqVEgx4).

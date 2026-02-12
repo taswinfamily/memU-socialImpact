@@ -8,7 +8,7 @@ from datetime import datetime
 from pathlib import Path
 from typing import Any
 
-# Add src to path for direct import - MUST be before any memu imports
+# Add src to path for direct import - MUST be before any impactmind imports
 src_path = Path(__file__).parent.parent / "src"
 if str(src_path) not in sys.path:
     sys.path.insert(0, str(src_path))
@@ -17,7 +17,7 @@ import pytest  # noqa: E402
 
 # Import directly from the models file path to avoid circular import through database/__init__.py
 # We use importlib to import the module directly without triggering the package __init__
-spec = importlib.util.spec_from_file_location("models", src_path / "memu" / "database" / "models.py")
+spec = importlib.util.spec_from_file_location("models", src_path / "impactmind" / "database" / "models.py")
 assert spec is not None
 assert spec.loader is not None
 models = importlib.util.module_from_spec(spec)
@@ -38,7 +38,7 @@ MemoryType = models.MemoryType
 ToolCallResult = models.ToolCallResult
 
 # Import tool memory utility functions
-util_tool_spec = importlib.util.spec_from_file_location("util_tool", src_path / "memu" / "utils" / "tool.py")
+util_tool_spec = importlib.util.spec_from_file_location("util_tool", src_path / "impactmind" / "utils" / "tool.py")
 assert util_tool_spec is not None
 assert util_tool_spec.loader is not None
 util_tool = importlib.util.module_from_spec(util_tool_spec)

@@ -1,6 +1,6 @@
 # SQLite Database Integration
 
-MemU supports SQLite as a lightweight, file-based database backend for memory storage. This is ideal for:
+ImpactMind supports SQLite as a lightweight, file-based database backend for memory storage. This is ideal for:
 
 - **Local development** and testing
 - **Single-user applications** with persistent storage
@@ -12,9 +12,9 @@ MemU supports SQLite as a lightweight, file-based database backend for memory st
 ### Basic Configuration
 
 ```python
-from memu.app import MemoryService
+from impactmind.app import MemoryService
 
-# Using default SQLite file (memu.db in current directory)
+# Using default SQLite file (impactmind.db in current directory)
 service = MemoryService(
     llm_profiles={"default": {"api_key": "your-api-key"}},
     database_config={
@@ -57,19 +57,19 @@ service = MemoryService(
 | Option | Type | Default | Description |
 |--------|------|---------|-------------|
 | `provider` | `str` | `"inmemory"` | Set to `"sqlite"` to use SQLite backend |
-| `dsn` | `str` | `"sqlite:///memu.db"` | SQLite connection string |
+| `dsn` | `str` | `"sqlite:///impactmind.db"` | SQLite connection string |
 
 ### DSN Format
 
 SQLite DSN follows this format:
 - **File-based**: `sqlite:///path/to/database.db`
 - **In-memory**: `sqlite:///:memory:`
-- **Relative path**: `sqlite:///./data/memu.db`
-- **Absolute path**: `sqlite:////home/user/data/memu.db` (note the 4 slashes)
+- **Relative path**: `sqlite:///./data/impactmind.db`
+- **Absolute path**: `sqlite:////home/user/data/impactmind.db` (note the 4 slashes)
 
 ## Vector Search
 
-SQLite doesn't have native vector support like PostgreSQL's pgvector. MemU uses **brute-force cosine similarity** for vector search when using SQLite:
+SQLite doesn't have native vector support like PostgreSQL's pgvector. ImpactMind uses **brute-force cosine similarity** for vector search when using SQLite:
 
 ```python
 service = MemoryService(
@@ -77,7 +77,7 @@ service = MemoryService(
     database_config={
         "metadata_store": {
             "provider": "sqlite",
-            "dsn": "sqlite:///memu.db",
+            "dsn": "sqlite:///impactmind.db",
         },
         "vector_index": {
             "provider": "bruteforce",  # This is the default for SQLite
@@ -109,7 +109,7 @@ You can export your SQLite database for backup or migration:
 import shutil
 
 # Simply copy the database file
-shutil.copy("memu.db", "memu_backup.db")
+shutil.copy("impactmind.db", "impactmind_backup.db")
 ```
 
 ### Import from SQLite to PostgreSQL
@@ -118,9 +118,9 @@ To migrate data from SQLite to PostgreSQL:
 
 ```python
 import json
-from memu.database.sqlite import build_sqlite_database
-from memu.database.postgres import build_postgres_database
-from memu.app.settings import DatabaseConfig
+from impactmind.database.sqlite import build_sqlite_database
+from impactmind.database.postgres import build_postgres_database
+from impactmind.app.settings import DatabaseConfig
 from pydantic import BaseModel
 
 class UserScope(BaseModel):
@@ -128,7 +128,7 @@ class UserScope(BaseModel):
 
 # Load from SQLite
 sqlite_config = DatabaseConfig(
-    metadata_store={"provider": "sqlite", "dsn": "sqlite:///memu.db"}
+    metadata_store={"provider": "sqlite", "dsn": "sqlite:///impactmind.db"}
 )
 sqlite_db = build_sqlite_database(config=sqlite_config, user_model=UserScope)
 sqlite_db.load_existing()
@@ -167,7 +167,7 @@ for res_id, resource in sqlite_db.resources.items():
 
 ```python
 import asyncio
-from memu.app import MemoryService
+from impactmind.app import MemoryService
 
 async def main():
     # Initialize with SQLite

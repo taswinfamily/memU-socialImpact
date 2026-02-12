@@ -13,7 +13,7 @@ import asyncio
 import os
 import sys
 
-from memu.app import MemoryService
+from impactmind.app import MemoryService
 
 src_path = os.path.abspath("src")
 sys.path.insert(0, src_path)

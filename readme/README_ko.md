@@ -1,18 +1,18 @@
-![MemU Banner](../assets/banner.png)
+![ImpactMind Banner](../assets/banner.png)
 
 <div align="center">
 
-# memU
+# ImpactMind
 
 ### AI 에이전트를 위한 상시 가동 프로액티브 메모리
 
-[![PyPI version](https://badge.fury.io/py/memu-py.svg)](https://badge.fury.io/py/memu-py)
+[![PyPI version](https://badge.fury.io/py/impactmind-py.svg)](https://badge.fury.io/py/impactmind-py)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 [![Python 3.13+](https://img.shields.io/badge/python-3.13+-blue.svg)](https://www.python.org/downloads/)
-[![Discord](https://img.shields.io/badge/Discord-Join%20Chat-5865F2?logo=discord&logoColor=white)](https://discord.gg/memu)
-[![Twitter](https://img.shields.io/badge/Twitter-Follow-1DA1F2?logo=x&logoColor=white)](https://x.com/memU_ai)
+[![Discord](https://img.shields.io/badge/Discord-Join%20Chat-5865F2?logo=discord&logoColor=white)](https://discord.gg/impactmind)
+[![Twitter](https://img.shields.io/badge/Twitter-Follow-1DA1F2?logo=x&logoColor=white)](https://x.com/ImpactMind_ai)
 
-<a href="https://trendshift.io/repositories/17374" target="_blank"><img src="https://trendshift.io/api/badge/repositories/17374" alt="NevaMind-AI%2FmemU | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
+<a href="https://trendshift.io/repositories/17374" target="_blank"><img src="https://trendshift.io/api/badge/repositories/17374" alt="ImpactMind-AI%2FImpactMind | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
 
 **[English](README_en.md) | [中文](README_zh.md) | [日本語](README_ja.md) | [한국어](README_ko.md) | [Español](README_es.md) | [Français](README_fr.md)**
 
@@ -20,29 +20,29 @@
 
 ---
 
-memU는 **24/7 프로액티브 에이전트**를 위해 구축된 메모리 프레임워크입니다.
+ImpactMind는 **24/7 프로액티브 에이전트**를 위해 구축된 메모리 프레임워크입니다.
 장시간 실행을 위해 설계되었으며, 에이전트를 항상 온라인으로 유지하는 **LLM 토큰 비용을 크게 절감**하여 상시 가동되고 진화하는 에이전트를 프로덕션 시스템에서 실용적으로 만듭니다.
-memU는 **사용자 의도를 지속적으로 캡처하고 이해**합니다. 명령이 없어도 에이전트는 당신이 무엇을 하려는지 파악하고 스스로 행동합니다.
+ImpactMind는 **사용자 의도를 지속적으로 캡처하고 이해**합니다. 명령이 없어도 에이전트는 당신이 무엇을 하려는지 파악하고 스스로 행동합니다.
 
 ---
 
-## 🤖 [OpenClaw (Moltbot, Clawdbot) Alternative](https://memu.bot)
+## 🤖 [OpenClaw (Moltbot, Clawdbot) Alternative](https://impactmind.bot)
 
-<img width="100%" src="https://github.com/NevaMind-AI/memU/blob/main/assets/memUbot.png" />
+<img width="100%" src="https://github.com/ImpactMind-AI/ImpactMind/blob/main/assets/ImpactMindbot.png" />
 
 - **Download-and-use and simple** to get started.
 - Builds long-term memory to **understand user intent** and act proactively.
 - **Cuts LLM token cost** with smaller context.
 
-Try now: [memU bot](https://memu.bot)
+Try now: [ImpactMind bot](https://impactmind.bot)
 
 ---
 
 ## 🗃️ 메모리는 파일 시스템, 파일 시스템은 메모리
 
-memU는 **메모리를 파일 시스템처럼** 다룹니다—구조화되고, 계층적이며, 즉시 접근 가능합니다.
+ImpactMind는 **메모리를 파일 시스템처럼** 다룹니다—구조화되고, 계층적이며, 즉시 접근 가능합니다.
 
-| 파일 시스템 | memU 메모리 |
+| 파일 시스템 | ImpactMind 메모리 |
 |------------|------------|
 | 📁 폴더 | 🏷️ 카테고리 (자동 정리된 주제) |
 | 📄 파일 | 🧠 메모리 아이템 (추출된 사실, 선호도, 스킬) |
@@ -71,14 +71,14 @@ memory/
     └── pending_tasks/
 ```
 
-파일 시스템이 원시 바이트를 정리된 데이터로 변환하듯, memU는 원시 상호작용을 **구조화되고, 검색 가능하며, 프로액티브한 인텔리전스**로 변환합니다.
+파일 시스템이 원시 바이트를 정리된 데이터로 변환하듯, ImpactMind는 원시 상호작용을 **구조화되고, 검색 가능하며, 프로액티브한 인텔리전스**로 변환합니다.
 
 ---
 
 ## ⭐️ 리포지토리에 스타를
 
-<img width="100%" src="https://github.com/NevaMind-AI/memU/blob/main/assets/star.gif" />
-MemU가 유용하거나 흥미롭다면, GitHub Star ⭐️를 눌러주시면 큰 힘이 됩니다.
+<img width="100%" src="https://github.com/ImpactMind-AI/ImpactMind/blob/main/assets/star.gif" />
+ImpactMind가 유용하거나 흥미롭다면, GitHub Star ⭐️를 눌러주시면 큰 힘이 됩니다.
 
 ---
 
@@ -111,7 +111,7 @@ python proactive.py
                  │                                                           │
                  ▼                                                           ▼
 ┌────────────────────────────────────────┐         ┌────────────────────────────────────────────────┐
-│         🤖 MAIN AGENT                  │         │              🧠 MEMU BOT                       │
+│         🤖 MAIN AGENT                  │         │              🧠 IMPACTMIND BOT                       │
 │                                        │         │                                                │
 │  Handle user queries & execute tasks   │  ◄───►  │  Monitor, memorize & proactive intelligence   │
 ├────────────────────────────────────────┤         ├────────────────────────────────────────────────┤
@@ -150,7 +150,7 @@ python proactive.py
                                              ▼
                               ┌──────────────────────────────┐
                               │     CONTINUOUS SYNC LOOP     │
-                              │  Agent ◄──► MemU Bot ◄──► DB │
+                              │  Agent ◄──► ImpactMind Bot ◄──► DB │
                               └──────────────────────────────┘
 ```
 
@@ -162,7 +162,7 @@ python proactive.py
 *에이전트가 관심사를 모니터링하고 관련 콘텐츠를 프로액티브하게 표시*
 ```python
 # 사용자가 AI 주제를 연구하고 있음
-MemU 추적: 읽기 기록, 저장한 기사, 검색 쿼리
+ImpactMind 추적: 읽기 기록, 저장한 기사, 검색 쿼리
 
 # 새 콘텐츠가 도착했을 때:
 에이전트: "검색 시스템에 대한 최근 연구와 일치하는 RAG 최적화에
@@ -179,7 +179,7 @@ MemU 추적: 읽기 기록, 저장한 기사, 검색 쿼리
 ### 2. **이메일 관리**
 *에이전트가 커뮤니케이션 패턴을 학습하고 일상적인 통신 처리*
 ```python
-# MemU가 시간에 따라 이메일 패턴을 관찰:
+# ImpactMind가 시간에 따라 이메일 패턴을 관찰:
 - 일반적인 시나리오에 대한 응답 템플릿
 - 우선 연락처와 긴급 키워드
 - 일정 선호도와 가용 시간
@@ -201,7 +201,7 @@ MemU 추적: 읽기 기록, 저장한 기사, 검색 쿼리
 ### 3. **트레이딩 & 금융 모니터링**
 *에이전트가 시장 컨텍스트와 사용자 투자 행동 추적*
 ```python
-# MemU가 트레이딩 선호도 학습:
+# ImpactMind가 트레이딩 선호도 학습:
 - 과거 결정에서의 위험 허용 범위
 - 선호 섹터 및 자산 클래스
 - 시장 이벤트에 대한 반응 패턴
@@ -227,7 +227,7 @@ MemU 추적: 읽기 기록, 저장한 기사, 검색 쿼리
 
 ## 🗂️ 계층적 메모리 아키텍처
 
-MemU의 3계층 시스템은 **반응적 쿼리**와 **프로액티브 컨텍스트 로딩**을 모두 지원합니다:
+ImpactMind의 3계층 시스템은 **반응적 쿼리**와 **프로액티브 컨텍스트 로딩**을 모두 지원합니다:
 
 <img width="100%" alt="structure" src="../assets/structure.png" />
 
@@ -250,13 +250,13 @@ MemU의 3계층 시스템은 **반응적 쿼리**와 **프로액티브 컨텍스
 
 프로액티브 메모리를 즉시 경험하세요:
 
-👉 **[memu.so](https://memu.so)** - 7×24 지속 학습을 제공하는 호스팅 서비스
+👉 **[impactmind.so](https://impactmind.so)** - 7×24 지속 학습을 제공하는 호스팅 서비스
 
-사용자 정의 프로액티브 워크플로우를 포함한 엔터프라이즈 배포는 **info@nevamind.ai**로 문의하세요
+사용자 정의 프로액티브 워크플로우를 포함한 엔터프라이즈 배포는 **info@impactmind.ai**로 문의하세요
 
 #### 클라우드 API (v3)
 
-| 기본 URL | `https://api.memu.so` |
+| 기본 URL | `https://api.impactmind.so` |
 |---------|----------------------|
 | 인증 | `Authorization: Bearer YOUR_API_KEY` |
 
@@ -267,7 +267,7 @@ MemU의 3계층 시스템은 **반응적 쿼리**와 **프로액티브 컨텍스
 | `POST` | `/api/v3/memory/categories` | 자동 생성된 카테고리 목록 |
 | `POST` | `/api/v3/memory/retrieve` | 메모리 쿼리 (프로액티브 컨텍스트 로딩 지원) |
 
-📚 **[전체 API 문서](https://memu.pro/docs#cloud-version)**
+📚 **[전체 API 문서](https://impactmind.pro/docs#cloud-version)**
 
 ---
 
@@ -293,10 +293,10 @@ python test_inmemory.py
 ```bash
 # pgvector가 포함된 PostgreSQL 시작
 docker run -d \
-  --name memu-postgres \
+  --name impactmind-postgres \
   -e POSTGRES_USER=postgres \
   -e POSTGRES_PASSWORD=postgres \
-  -e POSTGRES_DB=memu \
+  -e POSTGRES_DB=impactmind \
   -p 5432:5432 \
   pgvector/pgvector:pg16
 
@@ -317,11 +317,11 @@ python test_postgres.py
 
 ### 커스텀 LLM 및 임베딩 제공자
 
-MemU는 OpenAI 외에도 커스텀 LLM 및 임베딩 제공자를 지원합니다. `llm_profiles`로 구성:
+ImpactMind는 OpenAI 외에도 커스텀 LLM 및 임베딩 제공자를 지원합니다. `llm_profiles`로 구성:
 ```python
-from memu import MemUService
+from impactmind import ImpactMindService
 
-service = MemUService(
+service = ImpactMindService(
     llm_profiles={
         # LLM 작업용 기본 프로필
         "default": {
@@ -345,11 +345,11 @@ service = MemUService(
 
 ### OpenRouter 통합
 
-MemU는 [OpenRouter](https://openrouter.ai)를 모델 제공자로 지원하여 단일 API를 통해 여러 LLM 제공자에 액세스할 수 있습니다.
+ImpactMind는 [OpenRouter](https://openrouter.ai)를 모델 제공자로 지원하여 단일 API를 통해 여러 LLM 제공자에 액세스할 수 있습니다.
 
 #### 구성
 ```python
-from memu import MemoryService
+from impactmind import MemoryService
 
 service = MemoryService(
     llm_profiles={
@@ -430,7 +430,7 @@ result = await service.memorize(
 
 ### `retrieve()` - 이중 모드 인텔리전스
 
-MemU는 **프로액티브 컨텍스트 로딩**과 **반응적 쿼리**를 모두 지원:
+ImpactMind는 **프로액티브 컨텍스트 로딩**과 **반응적 쿼리**를 모두 지원:
 
 <img width="100%" alt="retrieve" src="../assets/retrieve.png" />
 
@@ -547,11 +547,11 @@ python examples/example_3_multimodal_memory.py
 
 ## 📊 성능
 
-MemU는 모든 추론 작업에서 Locomo 벤치마크에서 **92.09% 평균 정확도**를 달성하여 신뢰할 수 있는 프로액티브 메모리 작업을 입증합니다.
+ImpactMind는 모든 추론 작업에서 Locomo 벤치마크에서 **92.09% 평균 정확도**를 달성하여 신뢰할 수 있는 프로액티브 메모리 작업을 입증합니다.
 
 <img width="100%" alt="benchmark" src="https://github.com/user-attachments/assets/6fec4884-94e5-4058-ad5c-baac3d7e76d9" />
 
-상세 실험 데이터 보기: [memU-experiment](https://github.com/NevaMind-AI/memU-experiment)
+상세 실험 데이터 보기: [ImpactMind-experiment](https://github.com/ImpactMind-AI/ImpactMind-experiment)
 
 ---
 
@@ -559,14 +559,14 @@ MemU는 모든 추론 작업에서 Locomo 벤치마크에서 **92.09% 평균 정
 
 | 리포지토리 | 설명 | 프로액티브 기능 |
 |-----------|------|----------------|
-| **[memU](https://github.com/NevaMind-AI/memU)** | 핵심 프로액티브 메모리 엔진 | 7×24 학습 파이프라인, 자동 분류 |
-| **[memU-server](https://github.com/NevaMind-AI/memU-server)** | 지속 동기화가 포함된 백엔드 | 실시간 메모리 업데이트, 웹훅 트리거 |
-| **[memU-ui](https://github.com/NevaMind-AI/memU-ui)** | 시각적 메모리 대시보드 | 라이브 메모리 진화 모니터링 |
+| **[ImpactMind](https://github.com/ImpactMind-AI/ImpactMind)** | 핵심 프로액티브 메모리 엔진 | 7×24 학습 파이프라인, 자동 분류 |
+| **[ImpactMind-server](https://github.com/ImpactMind-AI/ImpactMind-server)** | 지속 동기화가 포함된 백엔드 | 실시간 메모리 업데이트, 웹훅 트리거 |
+| **[ImpactMind-ui](https://github.com/ImpactMind-AI/ImpactMind-ui)** | 시각적 메모리 대시보드 | 라이브 메모리 진화 모니터링 |
 
 **빠른 링크:**
-- 🚀 [MemU Cloud 체험](https://app.memu.so/quick-start)
-- 📚 [API 문서](https://memu.pro/docs)
-- 💬 [Discord 커뮤니티](https://discord.gg/memu)
+- 🚀 [ImpactMind Cloud 체험](https://app.impactmind.so/quick-start)
+- 📚 [API 문서](https://impactmind.pro/docs)
+- 💬 [Discord 커뮤니티](https://discord.gg/impactmind)
 
 ---
 
@@ -593,7 +593,7 @@ MemU는 모든 추론 작업에서 Locomo 벤치마크에서 **92.09% 평균 정
 
 ### 시작하기
 
-MemU에 기여하려면 개발 환경을 설정해야 합니다:
+ImpactMind에 기여하려면 개발 환경을 설정해야 합니다:
 
 #### 사전 요구사항
 - Python 3.13+
@@ -603,8 +603,8 @@ MemU에 기여하려면 개발 환경을 설정해야 합니다:
 #### 개발 환경 설정
 ```bash
 # 1. 리포지토리 포크 및 클론
-git clone https://github.com/YOUR_USERNAME/memU.git
-cd memU
+git clone https://github.com/YOUR_USERNAME/ImpactMind.git
+cd ImpactMind
 
 # 2. 개발 의존성 설치
 make install
@@ -649,10 +649,10 @@ make check
 
 ## 🌍 커뮤니티
 
-- **GitHub Issues**: [버그 보고 및 기능 요청](https://github.com/NevaMind-AI/memU/issues)
+- **GitHub Issues**: [버그 보고 및 기능 요청](https://github.com/ImpactMind-AI/ImpactMind/issues)
 - **Discord**: [커뮤니티 참여](https://discord.com/invite/hQZntfGsbJ)
-- **X (Twitter)**: [@memU_ai 팔로우](https://x.com/memU_ai)
-- **연락처**: info@nevamind.ai
+- **X (Twitter)**: [@ImpactMind_ai 팔로우](https://x.com/ImpactMind_ai)
+- **연락처**: info@impactmind.ai
 
 ---
 

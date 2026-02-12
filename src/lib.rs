@@ -2,7 +2,7 @@ use pyo3::prelude::*;
 
 #[pyfunction]
 fn hello_from_bin() -> String {
-    "Hello from memu!".to_string()
+    "ImpactMind v1.4.0".to_string()
 }
 
 /// A Python module implemented in Rust. The name of this function must match

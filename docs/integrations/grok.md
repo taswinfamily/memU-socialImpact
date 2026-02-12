@@ -1,6 +1,6 @@
 # Grok (xAI) Integration
 
-MemU supports **Grok**, the AI model from xAI, as a first-class LLM provider.
+ImpactMind supports **Grok**, the AI model from xAI, as a first-class LLM provider.
 
 ## Prerequisites
 
@@ -30,9 +30,9 @@ To use Grok as your LLM provider, switch the `provider` setting to `grok`. This 
 ### Python Example
 
 ```python
-from memu.app.settings import LLMConfig
+from impactmind.app.settings import LLMConfig
 
-# Configure MemU to use Grok
+# Configure ImpactMind to use Grok
 config = LLMConfig(
     provider="grok",
     # The default API key env var is XAI_API_KEY

@@ -1,10 +1,10 @@
 [project]
-name = "memu-py"
+name = "impactmind-py"
 version = "1.4.0"
 authors = [
-    {name = "MemU Team", email = "contact@nevamind.ai"},
+    {name = "ImpactMind Team", email = "contact@impactmind.ai"},
 ]
-description = "AI Memory and Conversation Management Framework - Simple as mem0, Powerful as MemU"
+description = "AI Memory and Conversation Management Framework - Simple as mem0, Powerful as ImpactMind"
 readme = "README.md"
 # license = {file = "LICENSE"}
 requires-python = ">=3.13"
@@ -35,8 +35,8 @@ requires = ["maturin>=1.0,<2.0"]
 build-backend = "maturin"
 
 [tool.maturin]
-module-name = "memu._core"
-python-packages = ["memu"]
+module-name = "impactmind._core"
+python-packages = ["impactmind"]
 python-source = "src"
 
 [dependency-groups]
@@ -72,12 +72,12 @@ langgraph = ["langgraph>=0.0.10", "langchain-core>=0.1.0"]
 claude = ["claude-agent-sdk>=0.1.24"]
 
 [project.urls]
-"Homepage" = "https://github.com/NevaMind-AI/MemU"
-"Bug Tracker" = "https://github.com/NevaMind-AI/MemU/issues"
-"Documentation" = "https://github.com/NevaMind-AI/MemU#readme"
+"Homepage" = "https://github.com/ImpactMind/ImpactMind"
+"Bug Tracker" = "https://github.com/ImpactMind/ImpactMind/issues"
+"Documentation" = "https://github.com/ImpactMind/ImpactMind#readme"
 
 [project.scripts]
-memu-server = "memu.server.cli:main"
+impact-mind = "impactmind.cli:main"
 
 [tool.deptry.per_rule_ignores]
 # Optional dependencies used in examples/
@@ -110,7 +110,7 @@ module = ["pgvector.*"]
 ignore_missing_imports = true
 
 [[tool.mypy.overrides]]
-module = ["memu.client.openai_wrapper"]
+module = ["impactmind.client.openai_wrapper"]
 disallow_untyped_defs = false
 warn_return_any = false
 
@@ -171,7 +171,7 @@ skip_empty = true
 
 [tool.coverage.run]
 branch = true
-source = ["memu"]
+source = ["impactmind"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
