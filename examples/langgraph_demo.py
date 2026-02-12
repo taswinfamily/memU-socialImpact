@@ -1,4 +1,4 @@
-"""Demo script for MemU LangGraph Integration."""
+"""Demo script for ImpactMind LangGraph Integration."""
 
 import asyncio
 import logging
@@ -10,8 +10,8 @@ try:
     import langgraph  # noqa: F401
     from langchain_core.tools import BaseTool
 
-    from memu.app.service import MemoryService
-    from memu.integrations.langgraph import MemULangGraphTools
+    from impactmind.app.service import MemoryService
+    from impactmind.integrations.langgraph import ImpactMindLangGraphTools
 except ImportError:
     print("Missing dependencies. Please run: uv sync --extra langgraph")
     sys.exit(1)
@@ -21,7 +21,7 @@ logging.basicConfig(level=logging.INFO)
 logger = logging.getLogger("langgraph_demo")
 
 
-async def initialize_infrastructure() -> MemULangGraphTools:
+async def initialize_infrastructure() -> ImpactMindLangGraphTools:
     """Initialize the MemoryService and the LangGraph adapter."""
     # Ensure OPENAI_API_KEY is present
     if not os.environ.get("OPENAI_API_KEY"):
@@ -29,7 +29,7 @@ async def initialize_infrastructure() -> MemULangGraphTools:
 
     # In a real scenario, you might load config from file or env
     service = MemoryService()
-    return MemULangGraphTools(service)
+    return ImpactMindLangGraphTools(service)
 
 
 async def process_conversation(tools: list[BaseTool], user_id: str) -> None:

@@ -4,8 +4,8 @@ import aiohttp
 
 from ..config import memorize_config
 
-BASE_URL = "https://api.memu.so"
-API_KEY = "your memu api key"
+BASE_URL = "https://api.impactmind.so"
+API_KEY = "your impactmind api key"
 USER_ID = "claude_user"
 AGENT_ID = "claude_agent"
 

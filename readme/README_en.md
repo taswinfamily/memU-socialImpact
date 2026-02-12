@@ -1,18 +1,18 @@
-![MemU Banner](../assets/banner.png)
+![ImpactMind Banner](../assets/banner.png)
 
 <div align="center">
 
-# memU
+# ImpactMind
 
 ### Always-On Proactive Memory for AI Agents
 
-[![PyPI version](https://badge.fury.io/py/memu-py.svg)](https://badge.fury.io/py/memu-py)
+[![PyPI version](https://badge.fury.io/py/impactmind-py.svg)](https://badge.fury.io/py/impactmind-py)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 [![Python 3.13+](https://img.shields.io/badge/python-3.13+-blue.svg)](https://www.python.org/downloads/)
-[![Discord](https://img.shields.io/badge/Discord-Join%20Chat-5865F2?logo=discord&logoColor=white)](https://discord.gg/memu)
-[![Twitter](https://img.shields.io/badge/Twitter-Follow-1DA1F2?logo=x&logoColor=white)](https://x.com/memU_ai)
+[![Discord](https://img.shields.io/badge/Discord-Join%20Chat-5865F2?logo=discord&logoColor=white)](https://discord.gg/impactmind)
+[![Twitter](https://img.shields.io/badge/Twitter-Follow-1DA1F2?logo=x&logoColor=white)](https://x.com/ImpactMind_ai)
 
-<a href="https://trendshift.io/repositories/17374" target="_blank"><img src="https://trendshift.io/api/badge/repositories/17374" alt="NevaMind-AI%2FmemU | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
+<a href="https://trendshift.io/repositories/17374" target="_blank"><img src="https://trendshift.io/api/badge/repositories/17374" alt="ImpactMind-AI%2FImpactMind | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
 
 **[English](README_en.md) | [中文](README_zh.md) | [日本語](README_ja.md) | [한국어](README_ko.md) | [Español](README_es.md) | [Français](README_fr.md)**
 
@@ -20,29 +20,29 @@
 
 ---
 
-memU is a memory framework built for **24/7 proactive agents**.
+ImpactMind is a memory framework built for **24/7 proactive agents**.
 It is designed for long-running use and greatly **reduces the LLM token cost** of keeping agents always online, making always-on, evolving agents practical in production systems.
-memU **continuously captures and understands user intent**. Even without a command, the agent can tell what you are about to do and act on it by itself.
+ImpactMind **continuously captures and understands user intent**. Even without a command, the agent can tell what you are about to do and act on it by itself.
 
 ---
 
-## 🤖 [OpenClaw (Moltbot, Clawdbot) Alternative](https://memu.bot)
+## 🤖 [OpenClaw (Moltbot, Clawdbot) Alternative](https://impactmind.bot)
 
-<img width="100%" src="https://github.com/NevaMind-AI/memU/blob/main/assets/memUbot.png" />
+<img width="100%" src="https://github.com/ImpactMind-AI/ImpactMind/blob/main/assets/ImpactMindbot.png" />
 
 - **Download-and-use and simple** to get started.
 - Builds long-term memory to **understand user intent** and act proactively.
 - **Cuts LLM token cost** with smaller context.
 
-Try now: [memU bot](https://memu.bot)
+Try now: [ImpactMind bot](https://impactmind.bot)
 
 ---
 
 ## 🗃️ Memory as File System, File System as Memory
 
-memU treats **memory like a file system**—structured, hierarchical, and instantly accessible.
+ImpactMind treats **memory like a file system**—structured, hierarchical, and instantly accessible.
 
-| File System | memU Memory |
+| File System | ImpactMind Memory |
 |-------------|-------------|
 | 📁 Folders | 🏷️ Categories (auto-organized topics) |
 | 📄 Files | 🧠 Memory Items (extracted facts, preferences, skills) |
@@ -71,14 +71,14 @@ memory/
     └── pending_tasks/
 ```
 
-Just as a file system turns raw bytes into organized data, memU transforms raw interactions into **structured, searchable, proactive intelligence**.
+Just as a file system turns raw bytes into organized data, ImpactMind transforms raw interactions into **structured, searchable, proactive intelligence**.
 
 ---
 
 ## ⭐️ Star the repository
 
-<img width="100%" src="https://github.com/NevaMind-AI/memU/blob/main/assets/star.gif" />
-If you find memU useful or interesting, a GitHub Star ⭐️ would be greatly appreciated.
+<img width="100%" src="https://github.com/ImpactMind-AI/ImpactMind/blob/main/assets/star.gif" />
+If you find ImpactMind useful or interesting, a GitHub Star ⭐️ would be greatly appreciated.
 
 ---
 
@@ -111,7 +111,7 @@ python proactive.py
                  │                                                           │
                  ▼                                                           ▼
 ┌────────────────────────────────────────┐         ┌────────────────────────────────────────────────┐
-│         🤖 MAIN AGENT                  │         │              🧠 MEMU BOT                       │
+│         🤖 MAIN AGENT                  │         │              🧠 IMPACTMIND BOT                       │
 │                                        │         │                                                │
 │  Handle user queries & execute tasks   │  ◄───►  │  Monitor, memorize & proactive intelligence   │
 ├────────────────────────────────────────┤         ├────────────────────────────────────────────────┤
@@ -150,7 +150,7 @@ python proactive.py
                                              ▼
                               ┌──────────────────────────────┐
                               │     CONTINUOUS SYNC LOOP     │
-                              │  Agent ◄──► MemU Bot ◄──► DB │
+                              │  Agent ◄──► ImpactMind Bot ◄──► DB │
                               └──────────────────────────────┘
 ```
 
@@ -162,7 +162,7 @@ python proactive.py
 *Agent monitors interests and proactively surfaces relevant content*
 ```python
 # User has been researching AI topics
-MemU tracks: reading history, saved articles, search queries
+ImpactMind tracks: reading history, saved articles, search queries
 
 # When new content arrives:
 Agent: "I found 3 new papers on RAG optimization that align with
@@ -179,7 +179,7 @@ Agent: "I found 3 new papers on RAG optimization that align with
 ### 2. **Email Management**
 *Agent learns communication patterns and handles routine correspondence*
 ```python
-# MemU observes email patterns over time:
+# ImpactMind observes email patterns over time:
 - Response templates for common scenarios
 - Priority contacts and urgent keywords
 - Scheduling preferences and availability
@@ -201,7 +201,7 @@ Agent: "You have 12 new emails. I've drafted responses for 3 routine
 ### 3. **Trading & Financial Monitoring**
 *Agent tracks market context and user investment behavior*
 ```python
-# MemU learns trading preferences:
+# ImpactMind learns trading preferences:
 - Risk tolerance from historical decisions
 - Preferred sectors and asset classes
 - Response patterns to market events
@@ -227,7 +227,7 @@ Agent: "NVDA dropped 5% in after-hours trading. Based on your past
 
 ## 🗂️ Hierarchical Memory Architecture
 
-MemU's three-layer system enables both **reactive queries** and **proactive context loading**:
+ImpactMind's three-layer system enables both **reactive queries** and **proactive context loading**:
 
 <img width="100%" alt="structure" src="../assets/structure.png" />
 
@@ -250,13 +250,13 @@ MemU's three-layer system enables both **reactive queries** and **proactive cont
 
 Experience proactive memory instantly:
 
-👉 **[memu.so](https://memu.so)** - Hosted service with 7×24 continuous learning
+👉 **[impactmind.so](https://impactmind.so)** - Hosted service with 7×24 continuous learning
 
-For enterprise deployment with custom proactive workflows, contact **info@nevamind.ai**
+For enterprise deployment with custom proactive workflows, contact **info@impactmind.ai**
 
 #### Cloud API (v3)
 
-| Base URL | `https://api.memu.so` |
+| Base URL | `https://api.impactmind.so` |
 |----------|----------------------|
 | Auth | `Authorization: Bearer YOUR_API_KEY` |
 
@@ -267,7 +267,7 @@ For enterprise deployment with custom proactive workflows, contact **info@nevami
 | `POST` | `/api/v3/memory/categories` | List auto-generated categories |
 | `POST` | `/api/v3/memory/retrieve` | Query memory (supports proactive context loading) |
 
-📚 **[Full API Documentation](https://memu.pro/docs#cloud-version)**
+📚 **[Full API Documentation](https://impactmind.pro/docs#cloud-version)**
 
 ---
 
@@ -293,10 +293,10 @@ python test_inmemory.py
 ```bash
 # Start PostgreSQL with pgvector
 docker run -d \
-  --name memu-postgres \
+  --name impactmind-postgres \
   -e POSTGRES_USER=postgres \
   -e POSTGRES_PASSWORD=postgres \
-  -e POSTGRES_DB=memu \
+  -e POSTGRES_DB=impactmind \
   -p 5432:5432 \
   pgvector/pgvector:pg16
 
@@ -317,11 +317,11 @@ See [`tests/test_inmemory.py`](../tests/test_inmemory.py) and [`tests/test_postg
 
 ### Custom LLM and Embedding Providers
 
-MemU supports custom LLM and embedding providers beyond OpenAI. Configure them via `llm_profiles`:
+ImpactMind supports custom LLM and embedding providers beyond OpenAI. Configure them via `llm_profiles`:
 ```python
-from memu import MemUService
+from impactmind import ImpactMindService
 
-service = MemUService(
+service = ImpactMindService(
     llm_profiles={
         # Default profile for LLM operations
         "default": {
@@ -345,11 +345,11 @@ service = MemUService(
 
 ### OpenRouter Integration
 
-MemU supports [OpenRouter](https://openrouter.ai) as a model provider, giving you access to multiple LLM providers through a single API.
+ImpactMind supports [OpenRouter](https://openrouter.ai) as a model provider, giving you access to multiple LLM providers through a single API.
 
 #### Configuration
 ```python
-from memu import MemoryService
+from impactmind import MemoryService
 
 service = MemoryService(
     llm_profiles={
@@ -430,7 +430,7 @@ result = await service.memorize(
 
 ### `retrieve()` - Dual-Mode Intelligence
 
-MemU supports both **proactive context loading** and **reactive querying**:
+ImpactMind supports both **proactive context loading** and **reactive querying**:
 
 <img width="100%" alt="retrieve" src="../assets/retrieve.png" />
 
@@ -547,11 +547,11 @@ python examples/example_3_multimodal_memory.py
 
 ## 📊 Performance
 
-MemU achieves **92.09% average accuracy** on the Locomo benchmark across all reasoning tasks, demonstrating reliable proactive memory operations.
+ImpactMind achieves **92.09% average accuracy** on the Locomo benchmark across all reasoning tasks, demonstrating reliable proactive memory operations.
 
 <img width="100%" alt="benchmark" src="https://github.com/user-attachments/assets/6fec4884-94e5-4058-ad5c-baac3d7e76d9" />
 
-View detailed experimental data: [memU-experiment](https://github.com/NevaMind-AI/memU-experiment)
+View detailed experimental data: [ImpactMind-experiment](https://github.com/ImpactMind-AI/ImpactMind-experiment)
 
 ---
 
@@ -559,14 +559,14 @@ View detailed experimental data: [memU-experiment](https://github.com/NevaMind-A
 
 | Repository | Description | Proactive Features |
 |------------|-------------|-------------------|
-| **[memU](https://github.com/NevaMind-AI/memU)** | Core proactive memory engine | 7×24 learning pipeline, auto-categorization |
-| **[memU-server](https://github.com/NevaMind-AI/memU-server)** | Backend with continuous sync | Real-time memory updates, webhook triggers |
-| **[memU-ui](https://github.com/NevaMind-AI/memU-ui)** | Visual memory dashboard | Live memory evolution monitoring |
+| **[ImpactMind](https://github.com/ImpactMind-AI/ImpactMind)** | Core proactive memory engine | 7×24 learning pipeline, auto-categorization |
+| **[ImpactMind-server](https://github.com/ImpactMind-AI/ImpactMind-server)** | Backend with continuous sync | Real-time memory updates, webhook triggers |
+| **[ImpactMind-ui](https://github.com/ImpactMind-AI/ImpactMind-ui)** | Visual memory dashboard | Live memory evolution monitoring |
 
 **Quick Links:**
-- 🚀 [Try MemU Cloud](https://app.memu.so/quick-start)
-- 📚 [API Documentation](https://memu.pro/docs)
-- 💬 [Discord Community](https://discord.gg/memu)
+- 🚀 [Try ImpactMind Cloud](https://app.impactmind.so/quick-start)
+- 📚 [API Documentation](https://impactmind.pro/docs)
+- 💬 [Discord Community](https://discord.gg/impactmind)
 
 ---
 
@@ -593,7 +593,7 @@ We welcome contributions from the community! Whether you're fixing bugs, adding 
 
 ### Getting Started
 
-To start contributing to MemU, you'll need to set up your development environment:
+To start contributing to ImpactMind, you'll need to set up your development environment:
 
 #### Prerequisites
 - Python 3.13+
@@ -603,8 +603,8 @@ To start contributing to MemU, you'll need to set up your development environmen
 #### Setup Development Environment
 ```bash
 # 1. Fork and clone the repository
-git clone https://github.com/YOUR_USERNAME/memU.git
-cd memU
+git clone https://github.com/YOUR_USERNAME/ImpactMind.git
+cd ImpactMind
 
 # 2. Install development dependencies
 make install
@@ -649,10 +649,10 @@ For detailed contribution guidelines, code standards, and development practices,
 
 ## 🌍 Community
 
-- **GitHub Issues**: [Report bugs & request features](https://github.com/NevaMind-AI/memU/issues)
+- **GitHub Issues**: [Report bugs & request features](https://github.com/ImpactMind-AI/ImpactMind/issues)
 - **Discord**: [Join the community](https://discord.com/invite/hQZntfGsbJ)
-- **X (Twitter)**: [Follow @memU_ai](https://x.com/memU_ai)
-- **Contact**: info@nevamind.ai
+- **X (Twitter)**: [Follow @ImpactMind_ai](https://x.com/ImpactMind_ai)
+- **Contact**: info@impactmind.ai
 
 ---
 

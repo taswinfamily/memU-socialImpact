@@ -1,4 +1,4 @@
-"""Unit tests for MemU LangGraph integration."""
+"""Unit tests for ImpactMind LangGraph integration."""
 
 from unittest.mock import AsyncMock
 
@@ -8,8 +8,8 @@ import pytest
 langgraph = pytest.importorskip("langgraph")
 from langchain_core.tools import StructuredTool  # noqa: E402
 
-from memu.app.service import MemoryService  # noqa: E402
-from memu.integrations.langgraph import MemULangGraphTools  # noqa: E402
+from impactmind.app.service import MemoryService  # noqa: E402
+from impactmind.integrations.langgraph import ImpactMindLangGraphTools  # noqa: E402
 
 
 @pytest.fixture
@@ -30,7 +30,7 @@ def mock_memory_service():
 @pytest.mark.asyncio
 async def test_adapter_initialization(mock_memory_service):
     """Test that the adapter initializes and exposes tools."""
-    adapter = MemULangGraphTools(mock_memory_service)
+    adapter = ImpactMindLangGraphTools(mock_memory_service)
     tools = adapter.tools()
 
     assert len(tools) == 2
@@ -44,7 +44,7 @@ async def test_adapter_initialization(mock_memory_service):
 @pytest.mark.asyncio
 async def test_save_memory_tool_execution(mock_memory_service):
     """Test the save_memory tool execution logic."""
-    adapter = MemULangGraphTools(mock_memory_service)
+    adapter = ImpactMindLangGraphTools(mock_memory_service)
     save_tool = adapter.save_memory_tool()
 
     inputs = {"content": "Test content", "user_id": "user_123", "metadata": {"key": "val"}}
@@ -62,7 +62,7 @@ async def test_save_memory_tool_execution(mock_memory_service):
 @pytest.mark.asyncio
 async def test_search_memory_tool_execution(mock_memory_service):
     """Test the search_memory tool execution logic."""
-    adapter = MemULangGraphTools(mock_memory_service)
+    adapter = ImpactMindLangGraphTools(mock_memory_service)
     search_tool = adapter.search_memory_tool()
 
     inputs = {"query": "Test query", "user_id": "user_123"}

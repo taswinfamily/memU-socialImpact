@@ -1,14 +1,14 @@
-MemU: Agentic Memory Framework - Technical Documentation
+ImpactMind: Agentic Memory Framework - Technical Documentation
 
 Introduction
 ============
-MemU is a sophisticated agentic memory framework designed to provide AI agents and applications with human-like memory capabilities. Unlike traditional RAG (Retrieval-Augmented Generation) systems that simply store and retrieve information, MemU organizes, categorizes, and maintains memories in a structured, semantically meaningful way.
+ImpactMind is a sophisticated agentic memory framework designed to provide AI agents and applications with human-like memory capabilities. Unlike traditional RAG (Retrieval-Augmented Generation) systems that simply store and retrieve information, ImpactMind organizes, categorizes, and maintains memories in a structured, semantically meaningful way.
 
 Core Concepts
 =============
 
 1. Memory Organization
-   MemU organizes information into several layers:
+   ImpactMind organizes information into several layers:
    - Memory Items: Individual pieces of information extracted from inputs
    - Memory Categories: Semantic groupings of related memories
    - Memory Types: Classifications of memory content (profile, event, knowledge, behavior)
@@ -117,7 +117,7 @@ Category Management
 ===================
 
 Dynamic Categorization:
-MemU automatically assigns memories to semantic categories based on content similarity. Categories are created and maintained dynamically as new memories are added.
+ImpactMind automatically assigns memories to semantic categories based on content similarity. Categories are created and maintained dynamically as new memories are added.
 
 Default Categories:
 - personal_info: Personal details and identity
@@ -139,7 +139,7 @@ Users can define custom categories with:
 - Summary generation for category overview
 
 Category Summaries:
-MemU maintains auto-generated summaries for each category that:
+ImpactMind maintains auto-generated summaries for each category that:
 - Provide overview of category contents
 - Get updated as new memories are added
 - Help with high-level information retrieval
@@ -255,7 +255,7 @@ API Reference
 Basic Usage Example:
 
 ```python
-from memu.app import MemoryService
+from impactmind.app import MemoryService
 
 # Initialize service
 service = MemoryService(
@@ -320,11 +320,11 @@ Upcoming Features:
 Contributing
 ============
 
-MemU is open source and welcomes contributions:
+ImpactMind is open source and welcomes contributions:
 - Bug reports and feature requests
 - Documentation improvements
 - Code contributions
 - Example applications
 - Performance optimizations
 
-For more information, visit: https://github.com/mem-labs/memU
+For more information, visit: https://github.com/mem-labs/ImpactMind

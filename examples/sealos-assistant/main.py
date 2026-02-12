@@ -1,6 +1,6 @@
 """
 Personal AI Assistant with Long-Term Memory
-Powered by MemU + FastAPI on Sealos DevBox
+Powered by ImpactMind + FastAPI on Sealos DevBox
 
 This example demonstrates how to build a memory-enabled AI assistant
 that can be deployed on Sealos DevBox with 1-click deployment.
@@ -30,7 +30,7 @@ src_path = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", "
 if os.path.exists(src_path):
     sys.path.insert(0, src_path)
 
-from memu.app import MemoryService
+from impactmind.app import MemoryService
 
 # Global memory service instance
 memory_service: MemoryService | None = None
@@ -64,25 +64,25 @@ def get_llm_profiles() -> dict:
 
 @asynccontextmanager
 async def lifespan(app: FastAPI):
-    """Initialize MemU memory service on startup."""
+    """Initialize ImpactMind memory service on startup."""
     global memory_service
 
     try:
         llm_profiles = get_llm_profiles()
         memory_service = MemoryService(llm_profiles=llm_profiles)
-        print("✓ MemU Memory Service initialized successfully")
+        print("✓ ImpactMind Memory Service initialized successfully")
     except Exception as e:
-        print(f"✗ Failed to initialize MemU: {e}")
+        print(f"✗ Failed to initialize ImpactMind: {e}")
         raise
 
     yield
 
-    print("Shutting down MemU Assistant...")
+    print("Shutting down ImpactMind Assistant...")
 
 
 app = FastAPI(
-    title="MemU Assistant",
-    description="AI Assistant with Long-Term Memory powered by MemU",
+    title="ImpactMind Assistant",
+    description="AI Assistant with Long-Term Memory powered by ImpactMind",
     version="1.0.0",
     lifespan=lifespan,
 )
@@ -131,7 +131,7 @@ class RecallResponse(BaseModel):
 async def root():
     """Service information and available endpoints."""
     return {
-        "service": "MemU Assistant",
+        "service": "ImpactMind Assistant",
         "description": "AI Assistant with Long-Term Memory",
         "version": "1.0.0",
         "status": "running",
@@ -282,5 +282,5 @@ if __name__ == "__main__":
     host = os.getenv("HOST", "0.0.0.0")
     port = int(os.getenv("PORT", 8000))
 
-    print(f"Starting MemU Assistant on {host}:{port}")
+    print(f"Starting ImpactMind Assistant on {host}:{port}")
     uvicorn.run("main:app", host=host, port=port, reload=True)

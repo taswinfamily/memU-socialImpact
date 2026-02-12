@@ -1,9 +1,9 @@
 import unittest
 from unittest.mock import patch
 
-from memu.app.settings import LLMConfig
-from memu.llm.backends.grok import GrokBackend
-from memu.llm.openai_sdk import OpenAISDKClient
+from impactmind.app.settings import LLMConfig
+from impactmind.llm.backends.grok import GrokBackend
+from impactmind.llm.openai_sdk import OpenAISDKClient
 
 
 class TestGrokProvider(unittest.IsolatedAsyncioTestCase):
@@ -14,7 +14,7 @@ class TestGrokProvider(unittest.IsolatedAsyncioTestCase):
         self.assertEqual(config.api_key, "XAI_API_KEY")
         self.assertEqual(config.chat_model, "grok-2-latest")
 
-    @patch("memu.llm.openai_sdk.AsyncOpenAI")
+    @patch("impactmind.llm.openai_sdk.AsyncOpenAI")
     async def test_client_initialization_with_grok_config(self, mock_async_openai):
         """Test that OpenAISDKClient initializes with Grok base URL when configured."""
         # Setup config

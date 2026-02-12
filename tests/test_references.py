@@ -11,7 +11,7 @@ Tests cover:
 
 from __future__ import annotations
 
-from memu.utils.references import (
+from impactmind.utils.references import (
     build_item_reference_map,
     extract_references,
     format_references_as_citations,

@@ -1,7 +1,7 @@
 """
-Getting Started with MemU: A Robust Example.
+Getting Started with ImpactMind: A Robust Example.
 
-This script demonstrates the core lifecycle of MemU:
+This script demonstrates the core lifecycle of ImpactMind:
 1.  **Initialization**: Setting up the client with secure API key handling.
 2.  **Memory Injection**: Adding a specific memory with metadata.
 3.  **Retrieval**: Searching for that memory using natural language.
@@ -20,7 +20,7 @@ import sys
 # Ensure src is in the path for local usage if custom installing
 sys.path.insert(0, os.path.abspath("src"))
 
-from memu.app import MemoryService
+from impactmind.app import MemoryService
 
 # Configure logging to show info but suppress noisy libraries
 logging.basicConfig(level=logging.INFO, format="%(asctime)s - %(levelname)s - %(message)s")
@@ -28,12 +28,12 @@ logging.getLogger("httpx").setLevel(logging.WARNING)
 
 
 async def main() -> None:
-    """Run the MemU lifecycle demonstration."""
-    print(">>> MemU Getting Started Example")
+    """Run the ImpactMind lifecycle demonstration."""
+    print(">>> ImpactMind Getting Started Example")
     print("-" * 30)
 
     # 1. API Key Handling
-    # MemU relies on an LLM backend (defaulting to OpenAI).
+    # ImpactMind relies on an LLM backend (defaulting to OpenAI).
     # We ensure the API key is present before proceeding.
     api_key = os.getenv("OPENAI_API_KEY")
     if not api_key:

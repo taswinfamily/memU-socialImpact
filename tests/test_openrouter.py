@@ -1,5 +1,5 @@
 """
-Test OpenRouter integration with MemU's full workflow.
+Test OpenRouter integration with ImpactMind's full workflow.
 
 Tests:
 1. Conversation memorization using OpenRouter
@@ -21,7 +21,7 @@ import pytest
 
 sys.path.insert(0, os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "src")))
 
-from memu.app import MemoryService
+from impactmind.app import MemoryService
 
 
 def _print_categories(categories, max_items=3):
@@ -84,7 +84,7 @@ async def _test_retrieve(service, queries, method, test_num, output_data):
 
 
 async def test_openrouter_full_workflow():
-    """Test OpenRouter integration with full MemU workflow."""
+    """Test OpenRouter integration with full ImpactMind workflow."""
     api_key = os.environ.get("OPENROUTER_API_KEY")
     if not api_key:
         pytest.skip("OPENROUTER_API_KEY environment variable not set")

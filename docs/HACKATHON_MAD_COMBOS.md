@@ -1,12 +1,12 @@
-# 🔥🔥🔥 MAD COMBO OPTIONS FOR MEMU HACKATHON 🔥🔥🔥
+# 🔥🔥🔥 MAD COMBO OPTIONS FOR IMPACTMIND HACKATHON 🔥🔥🔥
 
-> **Goal:** Implement high-impact features that MemU is missing, sourced from competitor analysis of 7 memory repos (memoripy, memlayer, ReMe, memX, memphora-sdk, MemOS, memor).
+> **Goal:** Implement high-impact features that ImpactMind is missing, sourced from competitor analysis of 7 memory repos (memoripy, memlayer, ReMe, memX, memphora-sdk, MemOS, memor).
 
 ---
 
 ## 📋 COMPLETE FEATURE GAP ANALYSIS
 
-### FEATURES MEMU IS MISSING (Deep Scan Results)
+### FEATURES IMPACTMIND IS MISSING (Deep Scan Results)
 
 #### FROM MEMORIPY:
 - ❌ `access_counts[]` - Track how often each memory is accessed
@@ -125,7 +125,7 @@ Result: Self-healing, self-optimizing memory that mimics human forgetting!
 ```
 
 ### The Pitch:
-> "MemU now has HUMAN-LIKE memory - it remembers what matters and forgets what doesn't!"
+> "ImpactMind now has HUMAN-LIKE memory - it remembers what matters and forgets what doesn't!"
 
 ### Technical Implementation:
 
@@ -167,7 +167,7 @@ Result: Clean, high-quality memory that doesn't bloat!
 ```
 
 ### The Pitch:
-> "MemU now has a BOUNCER - only important memories get in, garbage stays out!"
+> "ImpactMind now has a BOUNCER - only important memories get in, garbage stays out!"
 
 ### Technical Implementation:
 
@@ -214,7 +214,7 @@ Result: Memory that REASONS about relationships!
 ```
 
 ### The Pitch:
-> "MemU now has a BRAIN - it understands how things connect!"
+> "ImpactMind now has a BRAIN - it understands how things connect!"
 
 ### Technical Implementation:
 
@@ -264,7 +264,7 @@ Result: FULL LIFECYCLE MANAGEMENT - from birth to death!
 ```
 
 ### The Pitch:
-> "MemU memories now have a LIFECYCLE - they're born, they grow, they age, they die!"
+> "ImpactMind memories now have a LIFECYCLE - they're born, they grow, they age, they die!"
 
 ### Memory Lifecycle Diagram:
 
@@ -348,11 +348,11 @@ Step 5: Implement auto-pruning
 ### Files to Modify:
 
 ```
-memU/src/memu/database/models.py          # Add new fields
-memU/src/memu/database/inmemory/vector.py # Decay-aware retrieval
-memU/src/memu/app/memorize.py             # Salience gate
-memU/src/memu/app/retrieve.py             # Frequency/utility tracking
-memU/src/memu/app/service.py              # Auto-pruning service
+ImpactMind/src/impactmind/database/models.py          # Add new fields
+ImpactMind/src/impactmind/database/inmemory/vector.py # Decay-aware retrieval
+ImpactMind/src/impactmind/app/memorize.py             # Salience gate
+ImpactMind/src/impactmind/app/retrieve.py             # Frequency/utility tracking
+ImpactMind/src/impactmind/app/service.py              # Auto-pruning service
 ```
 
 ---
@@ -407,7 +407,7 @@ Result: Self-healing, self-optimizing memory that mimics human forgetting!
 ```
 
 ### The Pitch:
-> "MemU now has HUMAN-LIKE memory - it remembers what matters and forgets what doesn't!"
+> "ImpactMind now has HUMAN-LIKE memory - it remembers what matters and forgets what doesn't!"
 
 ---
 
@@ -435,7 +435,7 @@ Result: Clean, high-quality memory that doesn't bloat!
 ```
 
 ### The Pitch:
-> "MemU now has a BOUNCER - only important memories get in, garbage stays out!"
+> "ImpactMind now has a BOUNCER - only important memories get in, garbage stays out!"
 
 ---
 
@@ -467,7 +467,7 @@ Result: Memory that REASONS about relationships!
 ```
 
 ### The Pitch:
-> "MemU now has a BRAIN - it understands how things connect!"
+> "ImpactMind now has a BRAIN - it understands how things connect!"
 
 ---
 
@@ -496,7 +496,7 @@ Result: FULL LIFECYCLE MANAGEMENT - from birth to death!
 ```
 
 ### The Pitch:
-> "MemU memories now have a LIFECYCLE - they're born, they grow, they age, they die!"
+> "ImpactMind memories now have a LIFECYCLE - they're born, they grow, they age, they die!"
 
 ---
 
@@ -532,7 +532,7 @@ Result: Specialized memory for specialized tasks!
 ```
 
 ### The Pitch:
-> "MemU now has SPECIALIZED MEMORY - task memory, personal memory, tool memory!"
+> "ImpactMind now has SPECIALIZED MEMORY - task memory, personal memory, tool memory!"
 
 ---
 
@@ -562,7 +562,7 @@ Result: Handle infinite conversations without context overflow!
 ```
 
 ### The Pitch:
-> "MemU now handles INFINITE conversations - compress, compact, never forget!"
+> "ImpactMind now handles INFINITE conversations - compress, compact, never forget!"
 
 ---
 
@@ -621,11 +621,11 @@ Step 5: Implement auto-pruning
 ### Files to Modify:
 
 ```
-memU/src/memu/database/models.py          # Add new fields
-memU/src/memu/database/inmemory/vector.py # Decay-aware retrieval
-memU/src/memu/app/memorize.py             # Salience gate
-memU/src/memu/app/retrieve.py             # Frequency/utility tracking
-memU/src/memu/app/service.py              # Auto-pruning service
+ImpactMind/src/impactmind/database/models.py          # Add new fields
+ImpactMind/src/impactmind/database/inmemory/vector.py # Decay-aware retrieval
+ImpactMind/src/impactmind/app/memorize.py             # Salience gate
+ImpactMind/src/impactmind/app/retrieve.py             # Frequency/utility tracking
+ImpactMind/src/impactmind/app/service.py              # Auto-pruning service
 ```
 
 ---

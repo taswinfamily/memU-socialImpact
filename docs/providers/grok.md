@@ -1,6 +1,6 @@
 # Grok (xAI) Provider
 
-memU includes first-class support for [Grok](https://grok.x.ai/), allowing you to leverage xAI's powerful language models directly within your application.
+ImpactMind includes first-class support for [Grok](https://grok.x.ai/), allowing you to leverage xAI's powerful language models directly within your application.
 
 ## Prerequisites
 
@@ -24,7 +24,7 @@ GROK_API_KEY=xai-YOUR_API_KEY_HERE
 
 ### Defaults
 
-When you select the `grok` provider, memU automatically configures the following defaults:
+When you select the `grok` provider, ImpactMind automatically configures the following defaults:
 
 *   **Base URL**: `https://api.x.ai/v1`
 *   **Model**: `grok-2-latest`
@@ -36,8 +36,8 @@ You can enable the Grok provider by setting the `provider` field to `"grok"` in 
 ### Using Python Configuration
 
 ```python
-from memu.app.settings import LLMConfig
-from memu.app.service import MemoryService
+from impactmind.app.settings import LLMConfig
+from impactmind.app.service import MemoryService
 
 # Configure the LLM provider to use Grok
 llm_config = LLMConfig(provider="grok")

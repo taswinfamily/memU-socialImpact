@@ -7,7 +7,7 @@ from .common import get_memory_service
 USER_ID = "claude_user"
 
 
-@tool("memu_memory", "Retrieve memory based on a query", {"query": str})
+@tool("impactmind_memory", "Retrieve memory based on a query", {"query": str})
 async def get_memory(args: dict[str, Any]) -> dict[str, Any]:
     """Retrieve memory from the memory API based on the provided query."""
     query = {"role": "user", "content": args["query"]}
@@ -32,11 +32,11 @@ async def _get_todos() -> str:
     return todos
 
 
-@tool("memu_todos", "Retrieve todos for the user", {})
+@tool("impactmind_todos", "Retrieve todos for the user", {})
 async def get_todos() -> dict[str, Any]:
     """Retrieve todos from the memory API."""
     todos = await _get_todos()
     return {"content": [{"type": "text", "text": str(todos)}]}
 
 
-memu_server = create_sdk_mcp_server(name="memu", version="1.0.0", tools=[get_memory, get_todos])
+impactmind_server = create_sdk_mcp_server(name="impactmind", version="1.0.0", tools=[get_memory, get_todos])

@@ -1,18 +1,18 @@
-![MemU Banner](../assets/banner.png)
+![ImpactMind Banner](../assets/banner.png)
 
 <div align="center">
 
-# memU
+# ImpactMind
 
 ### 面向 AI 智能体的全天候主动记忆系统
 
-[![PyPI version](https://badge.fury.io/py/memu-py.svg)](https://badge.fury.io/py/memu-py)
+[![PyPI version](https://badge.fury.io/py/impactmind-py.svg)](https://badge.fury.io/py/impactmind-py)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 [![Python 3.13+](https://img.shields.io/badge/python-3.13+-blue.svg)](https://www.python.org/downloads/)
-[![Discord](https://img.shields.io/badge/Discord-Join%20Chat-5865F2?logo=discord&logoColor=white)](https://discord.gg/memu)
-[![Twitter](https://img.shields.io/badge/Twitter-Follow-1DA1F2?logo=x&logoColor=white)](https://x.com/memU_ai)
+[![Discord](https://img.shields.io/badge/Discord-Join%20Chat-5865F2?logo=discord&logoColor=white)](https://discord.gg/impactmind)
+[![Twitter](https://img.shields.io/badge/Twitter-Follow-1DA1F2?logo=x&logoColor=white)](https://x.com/ImpactMind_ai)
 
-<a href="https://trendshift.io/repositories/17374" target="_blank"><img src="https://trendshift.io/api/badge/repositories/17374" alt="NevaMind-AI%2FmemU | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
+<a href="https://trendshift.io/repositories/17374" target="_blank"><img src="https://trendshift.io/api/badge/repositories/17374" alt="ImpactMind-AI%2FImpactMind | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
 
 **[English](README_en.md) | [中文](README_zh.md) | [日本語](README_ja.md) | [한국어](README_ko.md) | [Español](README_es.md) | [Français](README_fr.md)**
 
@@ -20,29 +20,29 @@
 
 ---
 
-memU 是一个专为 **24/7 主动智能体**打造的记忆框架。
+ImpactMind 是一个专为 **24/7 主动智能体**打造的记忆框架。
 它专为长时间运行设计，能够大幅**降低保持智能体始终在线的 LLM token 成本**，使持续运行、不断进化的智能体在生产系统中变得切实可行。
-memU **持续捕获并理解用户意图**。即使没有明确指令，智能体也能判断你即将要做什么并主动执行。
+ImpactMind **持续捕获并理解用户意图**。即使没有明确指令，智能体也能判断你即将要做什么并主动执行。
 
 ---
 
-## 🤖 [OpenClaw (Moltbot, Clawdbot) Alternative](https://memu.bot)
+## 🤖 [OpenClaw (Moltbot, Clawdbot) Alternative](https://impactmind.bot)
 
-<img width="100%" src="https://github.com/NevaMind-AI/memU/blob/main/assets/memUbot.png" />
+<img width="100%" src="https://github.com/ImpactMind-AI/ImpactMind/blob/main/assets/ImpactMindbot.png" />
 
 - **Download-and-use and simple** to get started.
 - Builds long-term memory to **understand user intent** and act proactively.
 - **Cuts LLM token cost** with smaller context.
 
-Try now: [memU bot](https://memu.bot)
+Try now: [ImpactMind bot](https://impactmind.bot)
 
 ---
 
 ## 🗃️ 记忆即文件系统，文件系统即记忆
 
-memU 将**记忆视为文件系统**——结构化、层次化、即时可访问。
+ImpactMind 将**记忆视为文件系统**——结构化、层次化、即时可访问。
 
-| 文件系统 | memU 记忆 |
+| 文件系统 | ImpactMind 记忆 |
 |---------|----------|
 | 📁 文件夹 | 🏷️ 类别（自动组织的主题） |
 | 📄 文件 | 🧠 记忆条目（提取的事实、偏好、技能） |
@@ -71,14 +71,14 @@ memory/
     └── pending_tasks/
 ```
 
-正如文件系统将原始字节转化为有组织的数据，memU 将原始交互转化为**结构化、可搜索、主动式的智能**。
+正如文件系统将原始字节转化为有组织的数据，ImpactMind 将原始交互转化为**结构化、可搜索、主动式的智能**。
 
 ---
 
 ## ⭐️ 给项目点个星
 
-<img width="100%" src="https://github.com/NevaMind-AI/memU/blob/main/assets/star.gif" />
-如果你觉得 memU 有用或有趣，请给项目点个星 ⭐️，这将是对我们最大的支持！
+<img width="100%" src="https://github.com/ImpactMind-AI/ImpactMind/blob/main/assets/star.gif" />
+如果你觉得 ImpactMind 有用或有趣，请给项目点个星 ⭐️，这将是对我们最大的支持！
 
 ---
 
@@ -111,7 +111,7 @@ python proactive.py
                  │                                                           │
                  ▼                                                           ▼
 ┌────────────────────────────────────────┐         ┌────────────────────────────────────────────────┐
-│         🤖 MAIN AGENT                  │         │              🧠 MEMU BOT                       │
+│         🤖 MAIN AGENT                  │         │              🧠 IMPACTMIND BOT                       │
 │                                        │         │                                                │
 │  Handle user queries & execute tasks   │  ◄───►  │  Monitor, memorize & proactive intelligence   │
 ├────────────────────────────────────────┤         ├────────────────────────────────────────────────┤
@@ -150,7 +150,7 @@ python proactive.py
                                              ▼
                               ┌──────────────────────────────┐
                               │     CONTINUOUS SYNC LOOP     │
-                              │  Agent ◄──► MemU Bot ◄──► DB │
+                              │  Agent ◄──► ImpactMind Bot ◄──► DB │
                               └──────────────────────────────┘
 ```
 
@@ -162,7 +162,7 @@ python proactive.py
 *智能体监控用户兴趣，主动呈现相关内容*
 ```python
 # 用户一直在研究 AI 话题
-MemU 追踪：阅读历史、收藏文章、搜索查询
+ImpactMind 追踪：阅读历史、收藏文章、搜索查询
 
 # 当新内容到达时：
 智能体："我发现了 3 篇关于 RAG 优化的新论文，与你最近关于检索系统的
@@ -178,7 +178,7 @@ MemU 追踪：阅读历史、收藏文章、搜索查询
 ### 2. **邮件管理**
 *智能体学习沟通模式，处理日常通信*
 ```python
-# MemU 随时间观察邮件模式：
+# ImpactMind 随时间观察邮件模式：
 - 常见场景的回复模板
 - 优先联系人和紧急关键词
 - 日程偏好和可用时间
@@ -199,7 +199,7 @@ MemU 追踪：阅读历史、收藏文章、搜索查询
 ### 3. **交易与财务监控**
 *智能体追踪市场情况和用户投资行为*
 ```python
-# MemU 学习交易偏好：
+# ImpactMind 学习交易偏好：
 - 从历史决策中了解风险承受能力
 - 偏好的行业和资产类别
 - 对市场事件的响应模式
@@ -225,7 +225,7 @@ MemU 追踪：阅读历史、收藏文章、搜索查询
 
 ## 🗂️ 分层记忆架构
 
-MemU 的三层系统同时支持**响应式查询**和**主动上下文加载**：
+ImpactMind 的三层系统同时支持**响应式查询**和**主动上下文加载**：
 
 <img width="100%" alt="structure" src="../assets/structure.png" />
 
@@ -248,13 +248,13 @@ MemU 的三层系统同时支持**响应式查询**和**主动上下文加载**�
 
 立即体验主动记忆：
 
-👉 **[memu.so](https://memu.so)** - 提供 7×24 持续学习的托管服务
+👉 **[impactmind.so](https://impactmind.so)** - 提供 7×24 持续学习的托管服务
 
-如需具有自定义主动工作流的企业部署，请联系 **info@nevamind.ai**
+如需具有自定义主动工作流的企业部署，请联系 **info@impactmind.ai**
 
 #### 云 API (v3)
 
-| 基础 URL | `https://api.memu.so` |
+| 基础 URL | `https://api.impactmind.so` |
 |----------|----------------------|
 | 认证 | `Authorization: Bearer YOUR_API_KEY` |
 
@@ -265,7 +265,7 @@ MemU 的三层系统同时支持**响应式查询**和**主动上下文加载**�
 | `POST` | `/api/v3/memory/categories` | 列出自动生成的类别 |
 | `POST` | `/api/v3/memory/retrieve` | 查询记忆（支持主动上下文加载） |
 
-📚 **[完整 API 文档](https://memu.pro/docs#cloud-version)**
+📚 **[完整 API 文档](https://impactmind.pro/docs#cloud-version)**
 
 ---
 
@@ -291,10 +291,10 @@ python test_inmemory.py
 ```bash
 # 启动带 pgvector 的 PostgreSQL
 docker run -d \
-  --name memu-postgres \
+  --name impactmind-postgres \
   -e POSTGRES_USER=postgres \
   -e POSTGRES_PASSWORD=postgres \
-  -e POSTGRES_DB=memu \
+  -e POSTGRES_DB=impactmind \
   -p 5432:5432 \
   pgvector/pgvector:pg16
 
@@ -315,11 +315,11 @@ python test_postgres.py
 
 ### 自定义 LLM 和嵌入提供者
 
-MemU 支持 OpenAI 以外的自定义 LLM 和嵌入提供者。通过 `llm_profiles` 配置：
+ImpactMind 支持 OpenAI 以外的自定义 LLM 和嵌入提供者。通过 `llm_profiles` 配置：
 ```python
-from memu import MemUService
+from impactmind import ImpactMindService
 
-service = MemUService(
+service = ImpactMindService(
     llm_profiles={
         # LLM 操作的默认配置
         "default": {
@@ -343,11 +343,11 @@ service = MemUService(
 
 ### OpenRouter 集成
 
-MemU 支持 [OpenRouter](https://openrouter.ai) 作为模型提供者，让您通过单个 API 访问多个 LLM 提供者。
+ImpactMind 支持 [OpenRouter](https://openrouter.ai) 作为模型提供者，让您通过单个 API 访问多个 LLM 提供者。
 
 #### 配置
 ```python
-from memu import MemoryService
+from impactmind import MemoryService
 
 service = MemoryService(
     llm_profiles={
@@ -428,7 +428,7 @@ result = await service.memorize(
 
 ### `retrieve()` - 双模式智能
 
-MemU 同时支持**主动上下文加载**和**响应式查询**：
+ImpactMind 同时支持**主动上下文加载**和**响应式查询**：
 
 <img width="100%" alt="retrieve" src="../assets/retrieve.png" />
 
@@ -545,11 +545,11 @@ python examples/example_3_multimodal_memory.py
 
 ## 📊 性能表现
 
-MemU 在 Locomo 基准测试中，在所有推理任务上实现了 **92.09% 的平均准确率**，展示了可靠的主动记忆操作。
+ImpactMind 在 Locomo 基准测试中，在所有推理任务上实现了 **92.09% 的平均准确率**，展示了可靠的主动记忆操作。
 
 <img width="100%" alt="benchmark" src="https://github.com/user-attachments/assets/6fec4884-94e5-4058-ad5c-baac3d7e76d9" />
 
-查看详细实验数据：[memU-experiment](https://github.com/NevaMind-AI/memU-experiment)
+查看详细实验数据：[ImpactMind-experiment](https://github.com/ImpactMind-AI/ImpactMind-experiment)
 
 ---
 
@@ -557,14 +557,14 @@ MemU 在 Locomo 基准测试中，在所有推理任务上实现了 **92.09% 的
 
 | 仓库 | 描述 | 主动功能 |
 |------|------|----------|
-| **[memU](https://github.com/NevaMind-AI/memU)** | 核心主动记忆引擎 | 7×24 学习管道、自动分类 |
-| **[memU-server](https://github.com/NevaMind-AI/memU-server)** | 带持续同步的后端 | 实时记忆更新、webhook 触发 |
-| **[memU-ui](https://github.com/NevaMind-AI/memU-ui)** | 可视化记忆仪表板 | 实时记忆演化监控 |
+| **[ImpactMind](https://github.com/ImpactMind-AI/ImpactMind)** | 核心主动记忆引擎 | 7×24 学习管道、自动分类 |
+| **[ImpactMind-server](https://github.com/ImpactMind-AI/ImpactMind-server)** | 带持续同步的后端 | 实时记忆更新、webhook 触发 |
+| **[ImpactMind-ui](https://github.com/ImpactMind-AI/ImpactMind-ui)** | 可视化记忆仪表板 | 实时记忆演化监控 |
 
 **快速链接：**
-- 🚀 [试用 MemU 云服务](https://app.memu.so/quick-start)
-- 📚 [API 文档](https://memu.pro/docs)
-- 💬 [Discord 社区](https://discord.gg/memu)
+- 🚀 [试用 ImpactMind 云服务](https://app.impactmind.so/quick-start)
+- 📚 [API 文档](https://impactmind.pro/docs)
+- 💬 [Discord 社区](https://discord.gg/impactmind)
 
 ---
 
@@ -591,7 +591,7 @@ MemU 在 Locomo 基准测试中，在所有推理任务上实现了 **92.09% 的
 
 ### 开始贡献
 
-要开始为 MemU 做贡献，您需要设置开发环境：
+要开始为 ImpactMind 做贡献，您需要设置开发环境：
 
 #### 先决条件
 - Python 3.13+
@@ -601,8 +601,8 @@ MemU 在 Locomo 基准测试中，在所有推理任务上实现了 **92.09% 的
 #### 设置开发环境
 ```bash
 # 1. Fork 并克隆仓库
-git clone https://github.com/YOUR_USERNAME/memU.git
-cd memU
+git clone https://github.com/YOUR_USERNAME/ImpactMind.git
+cd ImpactMind
 
 # 2. 安装开发依赖
 make install
@@ -647,10 +647,10 @@ make check
 
 ## 🌍 社区
 
-- **GitHub Issues**：[报告错误和请求功能](https://github.com/NevaMind-AI/memU/issues)
+- **GitHub Issues**：[报告错误和请求功能](https://github.com/ImpactMind-AI/ImpactMind/issues)
 - **Discord**：[加入社区](https://discord.com/invite/hQZntfGsbJ)
-- **X (Twitter)**：[关注 @memU_ai](https://x.com/memU_ai)
-- **联系方式**：info@nevamind.ai
+- **X (Twitter)**：[关注 @ImpactMind_ai](https://x.com/ImpactMind_ai)
+- **联系方式**：info@impactmind.ai
 
 ---
 

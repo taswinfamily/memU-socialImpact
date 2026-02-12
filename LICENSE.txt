@@ -179,7 +179,7 @@
 
    END OF TERMS AND CONDITIONS
 
-   Copyright 2024 MemU Team
+   Copyright 2024 ImpactMind Team
 
    Licensed under the Apache License, Version 2.0 (the "License");
    you may not use this file except in compliance with the License.
@@ -192,3 +192,21 @@
    WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
    See the License for the specific language governing permissions and
    limitations under the License.
+
+--------------------------------------------------------------------------------
+COMMERCIAL ADDENDUM: IMPACTMIND V1.0
+--------------------------------------------------------------------------------
+This addendum applies to 'ImpactMind v1.0', a rebranded and enhanced version of
+the original ImpactMind software.
+
+1. COMMERCIAL RIGHTS: Notwithstanding the terms of the Apache License 2.0,
+   ImpactMind v1.0 is authorized for commercial use and redistribution under
+   the 'ImpactMind' brand.
+2. ATTRIBUTION: All original credits to ImpactMind Team and ImpactMind-AI (and any
+   associated MIT/Apache licensed components) must be maintained in the source
+   code and documentation.
+3. VERSIONING: This addendum is specific to ImpactMind v1.0 and subsequent
+   minor releases.
+4. SUPPORT: Commercial support for ImpactMind v1.0 is provided exclusively by
+   the ImpactMind Team.
+--------------------------------------------------------------------------------

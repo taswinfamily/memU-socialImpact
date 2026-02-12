@@ -1,13 +1,13 @@
 import os
 
-from memu.app import MemoryService
+from impactmind.app import MemoryService
 
 
 async def main():
     """Test with PostgreSQL storage."""
     api_key = os.environ.get("OPENAI_API_KEY")
     # Default port 5432; use 5433 if 5432 is occupied
-    postgres_dsn = os.environ.get("POSTGRES_DSN", "postgresql+psycopg://postgres:postgres@127.0.0.1:5432/memu")
+    postgres_dsn = os.environ.get("POSTGRES_DSN", "postgresql+psycopg://postgres:postgres@127.0.0.1:5432/impactmind")
     file_path = os.path.abspath("tests/example/example_conversation.json")
 
     print("\n" + "=" * 60)

@@ -1,6 +1,6 @@
-# MemU LangGraph Integration
+# ImpactMind LangGraph Integration
 
-The MemU LangGraph Integration provides a seamless adapter to expose MemU's powerful memory capabilities (`memorize` and `retrieve`) as standard [LangChain](https://python.langchain.com/) / [LangGraph](https://langchain-ai.github.io/langgraph/) tools. This allows your agents to persist information and recall it across sessions using MemU as the long-term memory backend.
+The ImpactMind LangGraph Integration provides a seamless adapter to expose ImpactMind's powerful memory capabilities (`memorize` and `retrieve`) as standard [LangChain](https://python.langchain.com/) / [LangGraph](https://langchain-ai.github.io/langgraph/) tools. This allows your agents to persist information and recall it across sessions using ImpactMind as the long-term memory backend.
 
 ## Overview
 
@@ -20,16 +20,16 @@ uv add langgraph langchain-core
 
 ## Quick Start
 
-Here is a complete example of how to initialize the MemU memory service and bind it to a LangGraph agent.
+Here is a complete example of how to initialize the ImpactMind memory service and bind it to a LangGraph agent.
 
 ```python
 import asyncio
 import os
-from memu.app.service import MemoryService
-from memu.integrations.langgraph import MemULangGraphTools
+from impactmind.app.service import MemoryService
+from impactmind.integrations.langgraph import ImpactMindLangGraphTools
 
 # Ensure you have your configuration set (e.g., env vars for DB connection)
-# os.environ["MEMU_DATABASE_URL"] = "..."
+# os.environ["IMPACTMIND_DATABASE_URL"] = "..."
 
 async def main():
     # 1. Initialize MemoryService
@@ -37,17 +37,17 @@ async def main():
     # If your service requires async init (check your specific implementation):
     # await memory_service.initialize()
 
-    # 2. Instantiate MemULangGraphTools
-    memu_tools = MemULangGraphTools(memory_service)
+    # 2. Instantiate ImpactMindLangGraphTools
+    impactmind_tools = ImpactMindLangGraphTools(memory_service)
 
     # Get the list of tools (BaseTool compatible)
-    tools = memu_tools.tools()
+    tools = impactmind_tools.tools()
 
     # 3. Example Usage: Manually invoking a tool
     # In a real app, you would pass 'tools' to your LangGraph agent or StateGraph.
 
     # Save a memory
-    save_tool = memu_tools.save_memory_tool()
+    save_tool = impactmind_tools.save_memory_tool()
     print("Saving memory...")
     result = await save_tool.ainvoke({
         "content": "The user prefers dark mode.",
@@ -57,7 +57,7 @@ async def main():
     print(f"Save Result: {result}")
 
     # Search for a memory
-    search_tool = memu_tools.search_memory_tool()
+    search_tool = impactmind_tools.search_memory_tool()
     print("\nSearching memory...")
     search_result = await search_tool.ainvoke({
         "query": "What are the user's preferences?",
@@ -71,12 +71,12 @@ if __name__ == "__main__":
 
 ## API Reference
 
-### `MemULangGraphTools`
+### `ImpactMindLangGraphTools`
 
 The main adapter class.
 
 ```python
-class MemULangGraphTools(memory_service: MemoryService)
+class ImpactMindLangGraphTools(memory_service: MemoryService)
 ```
 
 #### `save_memory_tool() -> StructuredTool`
